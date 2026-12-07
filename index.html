@@ -243,6 +243,161 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
 .unr{color:var(--main);font-weight:800;font-size:12px}
 .msg .del{border:none;background:none;color:var(--danger);font-size:12px;font-weight:700;padding:2px 4px}
 .cm .bub .h .unr{margin-left:6px}
+/* ── 건강 챌린지 (3.1.0) ── 테마 색(var)만 써서 공룡 숲·바다·딸기우유·밤하늘 모두 어울리게 */
+.xcard .xav{position:relative;width:52px;height:52px;flex:none;display:flex;align-items:flex-end;justify-content:center;border-radius:26px;background:var(--yellow);overflow:visible}
+.xcard .xav svg{margin-bottom:2px}
+.xcard .xav em{position:absolute;right:-6px;bottom:-4px;font-style:normal;font-size:10px;font-weight:800;background:var(--main);color:var(--onmain);border-radius:9px;padding:1px 6px;border:2px solid var(--card);line-height:14px}
+.xcard .go{flex:none;font-size:13px;font-weight:700;color:var(--main)}
+.xcard .heads{display:flex;margin-right:2px}.xcard .heads .av{border:2px solid var(--card);margin-left:-8px}.xcard .heads .av:first-child{margin-left:0}
+.xring{flex:none;position:relative;width:46px;height:46px}
+.xring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:var(--ink)}
+.xhero{background:var(--yellow);color:var(--accInk);border-radius:24px;padding:16px 8px 14px 18px;display:flex;align-items:center;gap:6px;overflow:hidden;position:relative}
+.xhero .xh-l{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.xhero .k{font-size:12px;font-weight:700;color:var(--accInk2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xhero .lv{font-size:38px;line-height:1.05}
+.xhero .lv small{font-size:16px;margin-left:6px;font-family:var(--hfont)}
+.xbar{height:12px;border-radius:6px;background:color-mix(in srgb,var(--accInk) 14%,transparent);overflow:hidden;margin:6px 0 2px}
+.xbar i{display:block;height:100%;border-radius:6px;background:var(--main);transition:width .5s}
+.xhero .xp{font-size:12px;color:var(--accInk)}
+.xhero .xh-r{flex:none;margin:-6px -4px -10px 0}
+.xstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.xstats div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:9px 4px;text-align:center}
+.xstats b{display:block;font-size:19px;line-height:1.2}
+.xstats small{font-size:11.5px;color:var(--mute)}
+.xday{grid-template-columns:1fr 1fr;margin-bottom:8px}
+.xday button{height:40px;font-size:13px}
+.xq{display:flex;align-items:center;gap:11px;padding:10px 12px 10px 12px;border-bottom:2px dashed var(--dash)}
+.xq:last-child{border-bottom:none}
+.xe{width:40px;height:40px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px;line-height:1}
+.xc-f{background:color-mix(in srgb,#F4A340 22%,var(--card))}.xc-w{background:color-mix(in srgb,#4A9EE0 20%,var(--card))}
+.xc-m{background:color-mix(in srgb,#3E9E5C 20%,var(--card))}.xc-h{background:color-mix(in srgb,#8A63D2 18%,var(--card))}
+.xc-b{background:color-mix(in srgb,#C99A12 20%,var(--card))}.xc-e{background:color-mix(in srgb,#8A90A6 18%,var(--card))}
+.xt{flex:1;min-width:0;display:flex;flex-direction:column}
+.xt b{font-size:15px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xt small{font-size:12px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xq.done .xt b{color:var(--mute);text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:color-mix(in srgb,var(--main) 55%,transparent)}
+.xx{flex:none;font-size:12px;font-weight:800;color:var(--main);background:color-mix(in srgb,var(--main) 12%,transparent);border-radius:10px;padding:2px 7px}
+.xq.done .xx{background:var(--main);color:var(--onmain)}
+.xck{width:40px;height:40px;border-radius:20px;border:2.5px solid var(--line2);background:var(--card);flex:none;display:flex;align-items:center;justify-content:center;color:transparent;padding:0}
+.xck.on{background:var(--main);border-color:var(--main);color:var(--onmain);box-shadow:0 3px 0 var(--main2)}
+.xck:active{transform:scale(.92)}
+.xck.auto{border-style:dashed}
+.cups{display:flex;gap:3px;margin-top:4px}
+.cups i{width:11px;height:14px;border-radius:2px 2px 5px 5px;border:1.5px solid color-mix(in srgb,#4A9EE0 70%,var(--card));background:transparent}
+.cups i.on{background:#4A9EE0;border-color:#4A9EE0}
+.xstep{display:flex;align-items:center;gap:2px;flex:none;border:2px solid var(--line2);border-radius:20px;height:40px;padding:0 2px}
+.xstep button{width:34px;height:34px;border:none;background:transparent;font-size:20px;font-weight:700;color:var(--main);border-radius:17px;padding:0;line-height:1}
+.xstep b{min-width:22px;text-align:center;font-size:15px}
+.xbonus{margin:0;padding:11px 14px;background:color-mix(in srgb,var(--yellow) 70%,var(--card));font-size:13px;color:var(--accInk);display:flex;justify-content:space-between;gap:8px;font-weight:700}
+.xbonus.done{background:var(--main);color:var(--onmain)}
+.xw{display:flex;flex-direction:column;gap:10px}
+.xw-top{display:flex;align-items:flex-end;gap:8px}
+.xw-top>div{flex:1;min-width:0}
+.xw-top small{display:block;font-size:12px;color:var(--mute)}
+.xw-top .now b{font-size:34px;line-height:1.05}
+.xw-top .now em{font-style:normal;font-size:15px;margin-left:2px;color:var(--sub)}
+.xw-top .d{text-align:center;background:var(--bg);border-radius:14px;padding:6px 4px}
+.xw-top .d b{font-size:16px}
+.xw-top .d b.down{color:var(--main)}.xw-top .d b.up{color:var(--sun)}
+.xtrack{position:relative;height:12px;border-radius:6px;background:var(--line);margin:22px 18px 2px 4px}
+.xtrack>i{display:block;height:100%;border-radius:6px;background:var(--main)}
+.xtrack .xmark{position:absolute;top:50%;transform:translate(-50%,-62%);display:flex}
+.xtrack .xmark .av{box-shadow:0 0 0 2.5px var(--card)}
+.xtrack .xflag{position:absolute;right:-18px;top:50%;transform:translateY(-58%);font-size:18px}
+.xw-row{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);padding:0 2px}
+.xchart{display:block;width:100%;height:auto;margin-top:2px}
+.xhint{margin:0;font-size:13px;color:var(--sub);line-height:1.55;background:var(--bg);border-radius:14px;padding:9px 12px}
+.xhint.warn{color:var(--danger);background:color-mix(in srgb,var(--danger) 8%,var(--card))}
+.xw-in{display:flex;gap:8px}
+.xw-in input{flex:1;min-width:0}
+.xw-in button{width:72px;border-radius:18px;border:none;background:var(--main);color:var(--onmain);font-weight:700;font-size:15px;flex:none}
+.xlock{font-size:12px!important;color:var(--mute);font-family:var(--bfont),sans-serif}
+.xweek{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:12px 8px}
+.xweek div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11px;color:var(--mute)}
+.xweek i{width:36px;height:36px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:13px;background:var(--bg);color:var(--faint);border:2px solid transparent}
+.xweek .ok i{background:var(--main);color:var(--onmain)}
+.xweek .part i{background:color-mix(in srgb,var(--main) 18%,var(--card));color:var(--main)}
+.xweek .td i{border-color:var(--main)}
+.xweek .td small{color:var(--main);font-weight:800}
+.xweek .fut i{opacity:.45}
+.xf{display:flex;align-items:center;gap:11px;padding:11px 12px;border-bottom:2px dashed var(--dash)}
+.xf:last-child{border-bottom:none}
+.xmini{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:5px}
+.xmini i{display:block;height:100%;background:var(--main);border-radius:3px}
+.xcheer{flex:none;border:2px solid var(--line2);background:var(--card);border-radius:18px;height:38px;padding:0 12px;font-size:13px;font-weight:700;color:var(--ink);white-space:nowrap}
+.xcheer.on{border-color:var(--main);color:var(--main)}
+.xcheer.sent{border-style:dashed;color:var(--mute)}
+.xcomp{padding:4px 12px 14px;border-bottom:2px dashed var(--dash);display:flex;flex-direction:column;gap:8px;background:color-mix(in srgb,var(--main) 5%,var(--card))}
+.xcomp .emo{display:flex;gap:6px}
+.xcomp .emo button{width:44px;height:44px;border-radius:14px;border:2px solid var(--line2);background:var(--card);font-size:22px;padding:0}
+.xcomp .emo button.on{border-color:var(--main);box-shadow:0 0 0 2px var(--main) inset}
+.xcomp .msgs{display:flex;flex-wrap:wrap;gap:6px}
+.xcomp .msgs button{border:1.5px solid var(--line2);background:var(--card);border-radius:14px;padding:6px 10px;font-size:13px;color:var(--ink)}
+.xcomp .msgs button.on{border-color:var(--main);color:var(--main);font-weight:700}
+.xcomp form{display:flex;gap:8px}.xcomp form input{flex:1;min-width:0;height:44px}
+.xcomp form button{width:72px;border:none;border-radius:16px;background:var(--main);color:var(--onmain);font-weight:700}
+.xcomp .lnk{border:none;background:none;color:var(--main);font-weight:700;font-size:13px;align-self:flex-start;padding:2px 0}
+.xgot{display:flex;gap:10px;align-items:flex-start;padding:10px 14px;border-bottom:2px dashed var(--dash)}
+.xgot:last-child{border-bottom:none}
+.xgot p{margin:0;font-size:14px;line-height:1.45;flex:1;min-width:0}.xgot p small{display:block;font-size:11px;color:var(--mute)}
+.xr{display:flex;align-items:center;gap:11px;padding:11px 12px;border-bottom:2px dashed var(--dash)}
+.xr:last-child{border-bottom:none}
+.xr.ready{background:color-mix(in srgb,var(--yellow) 60%,var(--card))}
+.xr.got{opacity:.55}
+.xr .xe{background:color-mix(in srgb,#E0548E 16%,var(--card))}
+.xr .act{flex:none;border:none;border-radius:16px;background:var(--main);color:var(--onmain);font-weight:700;font-size:13px;height:36px;padding:0 12px}
+.xr .del{flex:none;border:none;background:none;color:var(--faint);padding:6px}
+.xr .xt small{white-space:normal;line-height:1.4}
+.xrform{display:flex;flex-direction:column;gap:8px;padding:12px;border-top:2px dashed var(--dash)}
+.xrform .brow{display:flex;gap:8px}.xrform .brow>*{flex:1;min-width:0}
+.xrform button[type=submit]{height:48px;border:none;border-radius:16px;background:var(--main);color:var(--onmain);font-weight:700;font-size:15px}
+.xadd{border:none;background:none;width:100%;padding:12px;color:var(--main);font-weight:700;font-size:14px;border-top:2px dashed var(--dash)}
+.xbadges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px;padding:14px 8px}
+.xb{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px}
+.xb span{width:50px;height:50px;border-radius:17px;display:flex;align-items:center;justify-content:center;font-size:25px;background:color-mix(in srgb,var(--yellow) 85%,var(--card));box-shadow:0 3px 0 color-mix(in srgb,var(--accInk) 15%,transparent)}
+.xb b{font-size:11.5px;line-height:1.25}
+.xb small{font-size:10px;color:var(--mute);line-height:1.2}
+.xb.off span{background:var(--bg);box-shadow:none;filter:grayscale(1);opacity:.45}
+.xb.off b{color:var(--mute);font-weight:500}
+.xgrow{background:var(--card);border:2px solid var(--line);border-radius:24px;overflow:hidden}
+.xgrow .sky{position:relative;padding:22px 4px 0;background:linear-gradient(var(--bg),var(--card))}
+.xgrow .sky .sun{position:absolute;top:12px;left:18px;width:34px;height:34px;border-radius:17px;background:var(--yellow)}
+.xgrow .row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:end;position:relative;border:none;padding:0;gap:0;margin:0 -2px}
+.xgrow .row svg{display:block;overflow:visible}
+.xgrow .row div{display:flex;flex-direction:column;align-items:center}
+.xgrow .ground{height:16px;background:var(--hill);margin-top:-6px;border-radius:50% 50% 0 0/100% 100% 0 0}
+.xgrow .lbl2{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));text-align:center;padding:6px 4px 12px;background:var(--hill)}
+.xgrow .lbl2 b{font-size:12px;font-family:var(--hfont);font-weight:var(--hweight);color:var(--ink)}
+.xgrow .lbl2 small{display:block;font-size:10px;color:var(--sub);line-height:1.25}
+.xsteps{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.xsteps div{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--sub);line-height:1.5}
+.xsteps div span{width:34px;height:34px;flex:none;border-radius:12px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:18px}
+.xsteps b{color:var(--ink)}
+.xqe{border:2px solid var(--line);border-radius:18px;padding:10px;display:flex;flex-direction:column;gap:8px;background:var(--card)}
+.xqe.off{opacity:.6}
+.xqe .l1{display:flex;gap:8px;align-items:center}
+.xqe .l1 select{width:70px;flex:none;padding:0 22px 0 10px;font-size:20px;height:46px}
+.xqe .l1 input{flex:1;min-width:0;height:46px}
+.xqe .l2{display:flex;gap:6px;align-items:center}
+.xqe .l2 select{flex:1;min-width:0;height:42px;font-size:14px;padding:0 30px 0 10px;background-position:calc(100% - 16px) 50%,calc(100% - 10px) 50%}
+.xqe .l2 input{width:58px;flex:none;height:42px;text-align:center;padding:0 6px}
+.xqe .l2 .del{flex:none;border:none;background:none;color:var(--faint);padding:6px}
+.xqe .auto{font-size:12px;color:var(--mute)}
+.xlvup{position:fixed;inset:0;z-index:40;background:color-mix(in srgb,var(--ink) 55%,transparent);display:flex;align-items:center;justify-content:center;padding:24px;animation:xfade .25s}
+.xlvup .in{position:relative;background:var(--card);border-radius:28px;padding:22px 20px 18px;width:min(340px,100%);text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;overflow:hidden;animation:xpop .45s cubic-bezier(.2,1.5,.4,1)}
+.xlvup .glow{position:absolute;left:50%;top:40px;width:220px;height:220px;margin-left:-110px;border-radius:50%;background:radial-gradient(var(--yellow),transparent 68%)}
+.xlvup svg{position:relative}
+.xlvup .t1{font-size:30px;color:var(--main);position:relative}
+.xlvup .t2{font-size:17px;font-weight:700;position:relative}
+.xlvup .t3{font-size:13px;color:var(--mute);position:relative;margin-bottom:8px}
+.xlvup .cf{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;animation:xfall 1.8s ease-in forwards;opacity:.9}
+@keyframes xfade{from{opacity:0}}
+@keyframes xpop{from{transform:scale(.6);opacity:0}}
+@keyframes xfall{to{transform:translateY(420px) rotate(540deg);opacity:0}}
+@keyframes xbump{50%{transform:scale(1.18)}}
+.xbump{animation:xbump .35s}
+
+.xsetbtn{width:auto!important;padding:0 14px;font-size:13px;font-weight:700;color:var(--main);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -253,7 +408,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
 <script>
 (function () {
   'use strict';
-  var APP_VER = '3.0.3';
+  var APP_VER = '3.1.0';
   var THEMES = [['auto', '자동(밤엔 어둡게)', '#12161E', '#FFF8EC'], ['dino', '공룡 숲', '#2F7A4A', '#FFF8EC'], ['sea', '바다', '#1F6FA8', '#EEF6FB'], ['berry', '딸기우유', '#C93D6F', '#FFF4F6'], ['night', '밤하늘', '#4FB37C', '#12161E'], ['clean', '깔끔한 흰색', '#2F5DA8', '#F6F7F9']];
   var darkMq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
   function applyTheme(t) {
@@ -347,7 +502,8 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
     bubble: '<path d="M5 5h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-8l-4 3v-3H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/>',
     send: '<path d="M4 12l16-8-6 16-2.5-6.5z"/>',
-    bell: '<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/>'
+    bell: '<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/>',
+    chal: '<path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/>'
   };
   function ic(name, size, color, w) {
     return '<svg width="' + (size || 24) + '" height="' + (size || 24) + '" viewBox="0 0 24 24" fill="none" stroke="currentColor"' + (color ? ' style="color:' + color + '"' : '') + ' stroke-width="' + (w || 1.9) + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + I[name] + '</svg>';
@@ -555,7 +711,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
   var FB = window.__fbAdapter || (window.FAMCAL_FB && window.firebase ? realFB(window.FAMCAL_FB) : null);
   function realFB(cfg) {
     try { firebase.initializeApp(cfg); } catch (e) { return null; }
-    var auth = firebase.auth(), db = firebase.firestore(), unsubs = [], started = false, onColCb = null, onErrCb = null;
+    var auth = firebase.auth(), db = firebase.firestore(), unsubs = [], started = false, onColCb = null, onErrCb = null, lgen = 0;
     // 가족방: 모든 데이터는 rooms/{방 ID}/ 아래 (방은 서버가 출입증과 함께 알려 줌)
     var room = store('fc_room') || 'home';
     function P(path) { return 'rooms/' + room + '/' + path; }
@@ -568,15 +724,32 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
       [['events:rep', db.collection(P('events')).where('repeat', '!=', '안 함')], ['events:new', db.collection(P('events')).where('end', '>=', cut)],
         ['comments', db.collection(P('comments')).where('at', '>=', cut + ' 00:00:00')], ['todos', db.collection(P('todos'))],
         ['news', db.collection(P('news')).orderBy('at', 'desc').limit(60)], ['favs', db.collection(P('favs'))],
-        ['chat', db.collection(P('chat')).orderBy('at', 'desc').limit(200)], ['reads', db.collection(P('reads'))], ['bills', db.collection(P('bills'))]].forEach(function (x) {
+        ['chat', db.collection(P('chat')).orderBy('at', 'desc').limit(200)], ['reads', db.collection(P('reads'))], ['bills', db.collection(P('bills'))],
+        // 건강 챌린지(3.1.0): 가족에게 공개한 레벨·진행, 최근 40일 응원, 레벨 보상
+        ['chal', db.collection(P('chal')).where('pub', '==', true)], ['cheers', db.collection(P('cheers')).where('d', '>=', addDays(today(), -40))], ['rewards', db.collection(P('rewards'))]].forEach(function (x) {
         unsubs.push(x[1].onSnapshot(function (snap) {
           onColCb(x[0], snap.docs.map(function (d) { var o = d.data(); o._key = d.id; if (!('id' in o)) o.id = d.id; return o; }));
         }, function (err) {
           // 채팅·읽음·자주 쓰는 품목은 서버 규칙이 아직 없을 수도 있어서, 그것만 비워 두고 나머지는 계속 실시간 유지
           if (/^(chat|reads|favs|bills)$/.test(x[0])) { onColCb(x[0], []); return; }
+          if (/^(chal|cheers|rewards)$/.test(x[0])) { onColCb(x[0], [], err); return; }   // 서버 규칙이 아직 없으면 챌린지만 꺼 둠
           stop(); if (onErrCb) onErrCb(err);
         }));
       });
+      // 내 것만(체중·날짜별 기록·내 챌린지): 출입증에 적힌 내 이름으로
+      var gen = ++lgen;
+      try {
+        auth.currentUser.getIdTokenResult().then(function (r) {
+          var nm = r && r.claims && r.claims.name;
+          if (!nm || gen !== lgen || !started) return;
+          function one(col, ref) { unsubs.push(ref.onSnapshot(function (s) { onColCb(col, s.exists ? [Object.assign({}, s.data(), { id: s.id })] : []); }, function (err) { onColCb(col, [], err); })); }
+          one('chalMe', db.doc(P('chal/' + nm)));
+          one('body', db.doc(P('body/' + nm)));
+          unsubs.push(db.collection(P('days')).where('n', '==', nm).onSnapshot(function (snap) {
+            onColCb('days', snap.docs.map(function (d) { var o = d.data(); o.id = d.id; return o; }));
+          }, function (err) { onColCb('days', [], err); }));
+        }).catch(function () {});
+      } catch (e) {}
     }
     auth.onAuthStateChanged(function (u) { if (u) listen(); else stop(); });
     return {
@@ -622,8 +795,10 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
   }
   var fbSaveT = 0;
   var cmLive = [];
-  function fbData(col, docs) {
+  function fbData(col, docs, err) {
     if (!S.data) S.data = { members: [], events: [], comments: [], todos: [], news: [], holidays: [] };
+    var isX = /^(chal|chalMe|days|body|cheers|rewards)$/.test(col);
+    if (isX) { if (!xGot) xGot = {}; if (err) S.chalErr = true; else xGot[col] = 1; }
     if (col.indexOf('events') === 0) { evParts[col] = docs; col = 'events'; docs = mergeEvents(); }
     if (col === 'comments') {
       var me = FB.uid();
@@ -638,12 +813,13 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     S.data[col] = docs; S.lastLoad = Date.now();
     clearTimeout(fbSaveT); fbSaveT = setTimeout(function () { store('fc_cache', JSON.stringify(S.data)); }, 800);
     newsBadge();
+    if (isX) chalSync();
     if (S.view === 'search') { drawHits(); return; }
     if (S.pendingOpen && col === 'events' && openTarget(S.pendingOpen)) return;
     // 채팅·댓글 화면은 입력 중이어도 목록만 새로 그려서 바로 보이게
     if (S.view === 'chat' && document.getElementById('chatlist')) { drawChat(); return; }
     if (S.view === 'detail' && document.getElementById('cmlist') && typing()) { drawComments(); return; }
-    if (S.code && !S.stage && S.view !== 'edit' && S.view !== 'char' && !typing()) render(true);
+    if (S.code && !S.stage && S.view !== 'edit' && S.view !== 'char' && S.view !== 'xset' && !(S.view === 'chal' && xHold()) && !typing()) render(true);
   }
   var fbErrAt = 0;
   function fbErr(err) {
@@ -762,7 +938,8 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
       var keep = S.data || {};
       S.data = { me: d.me, appName: d.appName, members: d.members || [], holidays: d.holidays || [], today: d.today,
         events: keep.events || [], comments: keep.comments || [], todos: keep.todos || [], news: keep.news || [],
-        chat: keep.chat || [], reads: keep.reads || [], favs: keep.favs || [], bills: keep.bills || [] };   // 실시간 목록(채팅·읽음·자주 쓰는 품목)도 그대로 유지
+        chat: keep.chat || [], reads: keep.reads || [], favs: keep.favs || [], bills: keep.bills || [],
+        chal: keep.chal || [], chalMe: keep.chalMe || [], days: keep.days || [], body: keep.body || [], cheers: keep.cheers || [], rewards: keep.rewards || [] };   // 실시간 목록(채팅·읽음·자주 쓰는 품목)도 그대로 유지
       S.me = d.me || ''; S.stage = ''; store('fc_uid', d.uid || '');
       store('fc_cache', JSON.stringify(S.data));
       store('fc_room', d.room || 'home');
@@ -809,6 +986,637 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.add('hide'); }, msg.length > 30 ? 6000 : 2600);
   }
 
+
+  /* ═════════════════ 건강 챌린지 (3.1.0) ═════════════════
+   * 식단·물·운동을 하루 퀘스트로 체크 → 경험치 → 레벨 업 → 내 공룡이 자라요(알껍질→새싹→꽃→메달→왕관→반짝)
+   * Firebase rooms/{방}/
+   *   chal/{이름}   레벨·오늘 진행·퀘스트 목록 (pub=true일 때만 가족이 읽음, 쓰기는 본인만)
+   *   days/{이름}_{YYYY-MM}  날짜별 체크 기록·경험치 (본인만)
+   *   body/{이름}   체중 목표·기록 (본인만 읽고 씀 — 가족 화면에는 kg이 절대 안 나옴)
+   *   cheers/{날짜}_{보낸이}_{받는이}  응원 (하루 한 번, 받으면 +5 XP)
+   *   rewards/{id}  레벨 보상 (가족 누구나 걸고, 받는 사람이 '받았어요') */
+  var XQ_DEF = [
+    { id: 'q1', e: '🍳', t: '아침 챙겨 먹기', c: 'f', k: 'c', g: 1, x: 15, on: true, h: '' },
+    { id: 'q2', e: '🥗', t: '점심 건강하게 먹기', c: 'f', k: 'c', g: 1, x: 15, on: true, h: '' },
+    { id: 'q3', e: '🍲', t: '저녁 가볍게 먹기', c: 'f', k: 'c', g: 1, x: 15, on: true, h: '' },
+    { id: 'q4', e: '🌙', t: '야식·간식 참기', c: 'h', k: 'c', g: 1, x: 20, on: true, h: '자기 전에 체크해요' },
+    { id: 'q5', e: '💧', t: '물 8잔 마시기', c: 'w', k: 'n', g: 8, x: 10, on: true, h: '' },
+    { id: 'q6', e: '🏃', t: '운동 30분', c: 'm', k: 'c', g: 1, x: 30, on: true, h: '걷기·홈트 무엇이든' },
+    { id: 'q7', e: '⚖️', t: '체중 기록하기', c: 'b', k: 'w', g: 1, x: 5, on: true, h: '체중을 적으면 저절로 체크돼요' }
+  ];
+  var XICONS = [['🍳', 'f'], ['🥗', 'f'], ['🍲', 'f'], ['🍎', 'f'], ['🥛', 'f'], ['🥦', 'f'], ['🌙', 'h'], ['🚫', 'h'], ['🍰', 'h'],
+    ['💧', 'w'], ['🏃', 'm'], ['🚶', 'm'], ['🧘', 'm'], ['🏋️', 'm'], ['🚴', 'm'], ['⚖️', 'b'], ['😴', 'e'], ['📚', 'e'], ['✨', 'e']];
+  var XHINT = { f: '', w: '', m: '', h: '자기 전에 체크해요', b: '', e: '' };
+  var XEMO = ['👏', '💪', '🔥', '💗', '🥗', '⭐'];
+  var XMSG = ['오늘도 화이팅!', '정말 대단해!', '같이 운동하자', '조금만 더 힘내!', '오늘 최고야'];
+  var XBONUS = 30, XCHEER = 5;
+  var XSTAGE = [['갓 태어난', 1, '알껍질 모자'], ['새싹', 3, '머리 위 새싹'], ['꽃피는', 6, '예쁜 꽃'], ['메달 딴', 10, '금메달'], ['챔피언', 15, '반짝이는 왕관'], ['전설의', 20, '전설의 반짝임']];
+  var xGot = xGot || {}, xSyncT = 0;
+
+  /* ── 레벨 ── 레벨 L → L+1에 필요한 경험치: 100 + 30×(L-1) (Lv.10 ≈ 한 달, Lv.20 ≈ 석 달) */
+  function lvNeed(l) { return 100 + 30 * (l - 1); }
+  function lvOf(xp) { var l = 1, need = lvNeed(1); while (xp >= need && l < 999) { xp -= need; l++; need = lvNeed(l); } return { lv: l, cur: xp, need: need }; }
+  function stageOf(lv) { return lv >= 20 ? 5 : lv >= 15 ? 4 : lv >= 10 ? 3 : lv >= 6 ? 2 : lv >= 3 ? 1 : 0; }
+  function lvTitle(lv, kind) { return XSTAGE[stageOf(lv)][0] + ' ' + charName(kind); }
+  function nextStage(lv) { var s = stageOf(lv); return s >= 5 ? '' : 'Lv.' + XSTAGE[s + 1][1] + '이 되면 ' + XSTAGE[s + 1][2]; }
+
+  /* ── 공룡 꾸미기: 머리 위(알껍질·새싹·꽃·왕관)와 배(메달) 자리 ── */
+  var GEAR_AT = { rex: [92, 23, 57, 66], long: [90, 11, 52, 70], steg: [89, 50, 54, 70], tri: [88, 31, 51, 69], ptero: [76, 26, 60, 64], egg: [60, 20, 60, 72], ankylo: [92, 56, 54, 72], para: [86, 33, 53, 70] };
+  function gearSvg(kind, st) {
+    var a = GEAR_AT[kind] || GEAR_AT.tri, x = a[0], y = a[1], bx = a[2], by = a[3], s = '';
+    if (st >= 3) s += '<path d="M' + (bx - 9) + ' ' + (by - 13) + 'L' + (bx - 4) + ' ' + (by - 13) + 'L' + (bx + 1) + ' ' + (by - 3) + 'L' + (bx - 2) + ' ' + (by - 2) + 'Z" fill="#E5484D"/>' +
+      '<path d="M' + (bx + 9) + ' ' + (by - 13) + 'L' + (bx + 4) + ' ' + (by - 13) + 'L' + (bx - 1) + ' ' + (by - 3) + 'L' + (bx + 2) + ' ' + (by - 2) + 'Z" fill="#3F78E0"/>' +
+      '<circle cx="' + bx + '" cy="' + (by + 3) + '" r="7" fill="#F4C430" stroke="#C9930E" stroke-width="1.5"/><path d="M' + bx + ' ' + (by - 1) + 'l1.3 2.7 3 .4-2.2 2 .6 3-2.7-1.5-2.7 1.5.6-3-2.2-2 3-.4z" fill="#FFF1B8"/>';
+    if (st === 0) s += '<g transform="rotate(-12 ' + x + ' ' + y + ')"><path d="M' + (x - 13) + ' ' + (y + 2) + 'L' + (x - 9) + ' ' + (y + 6) + 'L' + (x - 5) + ' ' + (y + 2) + 'L' + (x - 1) + ' ' + (y + 6) + 'L' + (x + 3) + ' ' + (y + 2) + 'L' + (x + 7) + ' ' + (y + 6) + 'L' + (x + 11) + ' ' + (y + 2) + 'L' + (x + 13) + ' ' + (y + 3) +
+      'Q' + (x + 13) + ' ' + (y - 13) + ' ' + x + ' ' + (y - 13) + 'Q' + (x - 13) + ' ' + (y - 13) + ' ' + (x - 13) + ' ' + (y + 2) + 'Z" fill="#FFF3DC" stroke="#E3CB9A" stroke-width="1.6" stroke-linejoin="round"/>' +
+      '<circle cx="' + (x - 4) + '" cy="' + (y - 5) + '" r="2.4" fill="#F4DDB0"/><circle cx="' + (x + 5) + '" cy="' + (y - 2) + '" r="1.8" fill="#F4DDB0"/></g>';
+    else if (st === 1) s += '<path d="M' + x + ' ' + (y + 2) + 'Q' + (x + 1) + ' ' + (y - 5) + ' ' + x + ' ' + (y - 10) + '" fill="none" stroke="#3E8E45" stroke-width="2.6" stroke-linecap="round"/>' +
+      '<path d="M' + x + ' ' + (y - 8) + 'Q' + (x - 10) + ' ' + (y - 15) + ' ' + (x - 13) + ' ' + (y - 7) + 'Q' + (x - 6) + ' ' + (y - 2) + ' ' + x + ' ' + (y - 8) + 'Z" fill="#7CC97F"/>' +
+      '<path d="M' + x + ' ' + (y - 10) + 'Q' + (x + 8) + ' ' + (y - 21) + ' ' + (x + 15) + ' ' + (y - 13) + 'Q' + (x + 8) + ' ' + (y - 5) + ' ' + x + ' ' + (y - 10) + 'Z" fill="#5DB563"/>';
+    else if (st === 2 || st === 3) {
+      var fx = x + 2, fy = y - 6, i, pet = '';
+      for (i = 0; i < 5; i++) { var an = (i * 72 - 90) * Math.PI / 180; pet += '<circle cx="' + (fx + 5 * Math.cos(an)).toFixed(1) + '" cy="' + (fy + 5 * Math.sin(an)).toFixed(1) + '" r="4.3" fill="#FF8FB3"/>'; }
+      s += '<path d="M' + (x - 2) + ' ' + (y + 2) + 'Q' + (x - 1) + ' ' + (y - 2) + ' ' + fx + ' ' + fy + '" stroke="#3E8E45" stroke-width="2" fill="none"/>' + pet + '<circle cx="' + fx + '" cy="' + fy + '" r="3.4" fill="#FFD34D"/>';
+    } else {
+      s += '<path d="M' + (x - 13) + ' ' + (y + 2) + 'L' + (x - 15) + ' ' + (y - 11) + 'L' + (x - 7) + ' ' + (y - 4) + 'L' + x + ' ' + (y - 15) + 'L' + (x + 7) + ' ' + (y - 4) + 'L' + (x + 15) + ' ' + (y - 11) + 'L' + (x + 13) + ' ' + (y + 2) + 'Z" fill="#F4C430" stroke="#C9930E" stroke-width="1.6" stroke-linejoin="round"/>' +
+        '<circle cx="' + x + '" cy="' + (y - 3) + '" r="2.6" fill="#E5484D"/><circle cx="' + (x - 8) + '" cy="' + (y - 2) + '" r="1.7" fill="#3F78E0"/><circle cx="' + (x + 8) + '" cy="' + (y - 2) + '" r="1.7" fill="#3F78E0"/>' +
+        '<circle cx="' + (x - 15) + '" cy="' + (y - 12) + '" r="2" fill="#FFE27A"/><circle cx="' + x + '" cy="' + (y - 16) + '" r="2.2" fill="#FFE27A"/><circle cx="' + (x + 15) + '" cy="' + (y - 12) + '" r="2" fill="#FFE27A"/>';
+    }
+    if (st >= 5) [[12, 22, 6], [24, 6, 4], [112, 50, 5], [16, 84, 4]].forEach(function (p) {
+      var cx = p[0], cy = p[1], r = p[2];
+      s += '<path d="M' + cx + ' ' + (cy - r) + 'Q' + cx + ' ' + cy + ' ' + (cx + r) + ' ' + cy + 'Q' + cx + ' ' + cy + ' ' + cx + ' ' + (cy + r) + 'Q' + cx + ' ' + cy + ' ' + (cx - r) + ' ' + cy + 'Q' + cx + ' ' + cy + ' ' + cx + ' ' + (cy - r) + 'Z" fill="#FFC83D"/>';
+    });
+    return s;
+  }
+  function dinoStage(kind, color, size, st, flip, label) {
+    return '<svg width="' + size + '" height="' + Math.round(size * 118 / 120) + '" viewBox="0 -18 120 118" ' + (label ? 'role="img" aria-label="' + esc(label) + '"' : 'aria-hidden="true"') + '><g' + (flip ? ' transform="translate(120,0) scale(-1,1)"' : '') + '>' +
+      dinoBody(kind, mix(color, 0.3), mix(color, 0.78)) + gearSvg(kind, st) + '</g></svg>';
+  }
+  function dinoLv(name, size, lv, flip) { return dinoStage(kindOf(name), colorOf(name), size, stageOf(lv), flip, name + '의 공룡 · Lv.' + lv); }
+
+  /* ── 데이터 ── */
+  function xd(col) { return (S.data && S.data[col]) || []; }
+  function cpro(name) {
+    if (name === S.me) return xd('chalMe')[0] || null;
+    return xd('chal').filter(function (p) { return p.n === name; })[0] || null;
+  }
+  function xQsClean(qs) {
+    return (qs || XQ_DEF).slice(0, 12).map(function (q) {
+      return { id: String(q.id || ('q' + Math.random().toString(36).slice(2, 8))), e: String(q.e || '✨'), t: String(q.t || '퀘스트').slice(0, 20), c: q.c || 'e', k: q.k === 'n' || q.k === 'w' ? q.k : 'c',
+        g: Math.max(1, Math.min(30, +q.g || 1)), x: Math.max(5, Math.min(30, +q.x || 10)), on: q.on !== false, h: String(q.h || '').slice(0, 30) };
+    });
+  }
+  function myQs() { var p = cpro(S.me); return xQsClean(p && p.qs); }
+  function activeQs() { return myQs().filter(function (q) { return q.on; }); }
+  function needOf() { var p = cpro(S.me), n = activeQs().length || 1; return Math.max(1, Math.min(n, (p && +p.need) || Math.round(n * 0.7) || 1)); }
+  function monthDoc(ym) { var d = xd('days').filter(function (x) { return x.m === ym; })[0]; return d ? { n: S.me, m: ym, d: JSON.parse(JSON.stringify(d.d || {})) } : { n: S.me, m: ym, d: {} }; }
+  function putMonth(doc) {
+    if (!S.data) return;
+    var l = xd('days').filter(function (x) { return x.m !== doc.m; });
+    l.push({ id: S.me + '_' + doc.m, n: S.me, m: doc.m, d: doc.d }); S.data.days = l;
+  }
+  function dayRec(date) { var d = xd('days').filter(function (x) { return x.m === date.slice(0, 7); })[0]; return (d && d.d && d.d[date.slice(8)]) || null; }
+  function allDays() {
+    var out = [];
+    xd('days').forEach(function (doc) { Object.keys(doc.d || {}).forEach(function (dd) { out.push([doc.m + '-' + dd, doc.d[dd]]); }); });
+    return out.sort(function (a, b) { return a[0] < b[0] ? -1 : 1; });
+  }
+  function qDone(q, rec) { var v = rec && rec.q ? rec.q[q.id] : 0; return q.k === 'n' ? (+v || 0) >= (q.g || 1) : !!v; }
+  function qVal(q, rec) { var v = rec && rec.q ? rec.q[q.id] : 0; return q.k === 'n' ? (+v || 0) : !!v; }
+  function cheersTo(name, d) { return xd('cheers').filter(function (c) { return c.to === name && (!d || c.d === d); }); }
+  function cheerSent(to) { var td = today(); return xd('cheers').some(function (c) { return c.d === td && c.by === S.me && c.to === to; }); }
+  function calcDay(date, q) {
+    var qs = activeQs(), n = 0, x = 0, out = {};
+    Object.keys(q || {}).forEach(function (k) { out[k] = q[k]; });   // 꺼 둔 퀘스트 값도 남겨 둠(다시 켜면 그대로)
+    qs.forEach(function (it) {
+      var v = it.k === 'n' ? Math.max(0, Math.min(99, Math.round(+q[it.id] || 0))) : !!q[it.id];
+      out[it.id] = v;
+      if (it.k === 'n' ? v >= (it.g || 1) : v) { n++; x += it.x; }
+    });
+    var all = qs.length > 0 && n === qs.length, c = Math.min(3, cheersTo(S.me, date).length);
+    return { q: out, x: x + (all ? XBONUS : 0) + c * XCHEER, ok: n >= needOf(), all: all, n: n, t: qs.length, c: c };
+  }
+  function chalStats() {
+    var days = allDays(), xp = 0, okd = {}, td = today(), mon = td.slice(0, 7), monOk = 0, cheers = 0;
+    days.forEach(function (p) { xp += Math.max(0, +p[1].x || 0); cheers += +p[1].c || 0; if (p[1].ok) { okd[p[0]] = 1; if (p[0].slice(0, 7) === mon) monOk++; } });
+    var st = 0, cur = okd[td] ? td : addDays(td, -1);
+    while (okd[cur]) { st++; cur = addDays(cur, -1); }
+    var best = 0, run = 0, prev = '';
+    Object.keys(okd).sort().forEach(function (d) { run = prev && addDays(prev, 1) === d ? run + 1 : 1; prev = d; if (run > best) best = run; });
+    var L = lvOf(xp), r = dayRec(td);
+    return { xp: xp, lv: L.lv, cur: L.cur, need: L.need, st: st, best: best, monOk: monOk, todayX: r ? +r.x || 0 : 0, cheers: cheers };
+  }
+  function body() { return xd('body')[0] || null; }
+  function wLog() { var b = body(), w = (b && b.w) || {}; return Object.keys(w).sort().map(function (d) { return [d, +w[d]]; }).filter(function (p) { return p[1] > 0; }); }
+  function wNow() { var l = wLog(); return l.length ? l[l.length - 1][1] : null; }
+  function wStart() { var b = body(), l = wLog(); return (b && +b.s) || (l[0] ? l[0][1] : null); }
+  function goalPct() {
+    var b = body(), s = wStart(), n = wNow();
+    if (!b || !+b.t || s == null || n == null || Math.abs(s - b.t) < 0.05) return -1;
+    return Math.max(0, Math.min(100, Math.round((s - n) / (s - b.t) * 100)));
+  }
+  function sharePct() { var b = body(); return b && b.sh ? goalPct() : -1; }
+  function fmtKg(v) { return (Math.round(v * 10) / 10).toFixed(1); }
+  function xNum(v) { var n = parseFloat(String(v == null ? '' : v).replace(',', '.')); return isFinite(n) ? Math.round(n * 10) / 10 : 0; }
+  function rewards() { return xd('rewards'); }
+  function rwById(id) { return rewards().filter(function (r) { return r.id === id; })[0]; }
+  function pubs() { return xd('chal').filter(function (p) { return p.n && p.n !== S.me && memberOf(p.n); }).sort(function (a, b) { return (b.lv || 0) - (a.lv || 0); }); }
+  function profDoc() {
+    var p = cpro(S.me) || {}, s = chalStats(), td = today(), r = dayRec(td), qs = xQsClean(p.qs);
+    return { n: S.me, pub: p.pub !== false, qs: qs, need: needOf(), start: p.start || td, xp: s.xp, lv: s.lv, st: s.st, best: s.best,
+      td: td, dn: r ? (r.n || 0) : 0, tot: qs.filter(function (q) { return q.on; }).length, pct: sharePct(), at: nowStamp() };
+  }
+  function profSame(a, b) {
+    if (!a) return false;
+    return ['pub', 'need', 'start', 'xp', 'lv', 'st', 'best', 'td', 'dn', 'tot', 'pct'].every(function (k) { return a[k] === b[k]; }) && JSON.stringify(xQsClean(a.qs)) === JSON.stringify(b.qs);
+  }
+  function monthOp(doc) { return ['set', 'days/' + S.me + '_' + doc.m, { n: S.me, m: doc.m, d: doc.d }]; }
+  function bodyDoc(o) { var b = body() || {}; o = o || {}; return { n: S.me, h: 'h' in o ? o.h : (+b.h || 0), s: 's' in o ? o.s : (+b.s || 0), t: 't' in o ? o.t : (+b.t || 0), by: 'by' in o ? o.by : (b.by || ''), sh: 'sh' in o ? !!o.sh : !!b.sh, w: o.w || JSON.parse(JSON.stringify(b.w || {})) }; }
+
+  /* ── 저장 (FBOPS: 화면 먼저 바꾸고 Firebase에 저장) ── */
+  FBOPS.xDay = function (c, d, date, q) {
+    var m = monthDoc(date.slice(0, 7)); m.d[date.slice(8)] = calcDay(date, q); putMonth(m);
+    var pd = profDoc(); S.data.chalMe = [pd];
+    return FB.batch([monthOp(m), ['set', 'chal/' + S.me, pd]]);
+  };
+  FBOPS.xWeight = function (c, d, date, kg) {
+    var nb = bodyDoc(); if (kg) nb.w[date] = kg; else delete nb.w[date];
+    S.data.body = [nb];
+    var ops = [['set', 'body/' + S.me, nb]], wq = activeQs().filter(function (q) { return q.k === 'w'; })[0];
+    if (wq) {
+      var r = dayRec(date), q = JSON.parse(JSON.stringify((r && r.q) || {})); q[wq.id] = !!kg;
+      var m = monthDoc(date.slice(0, 7)); m.d[date.slice(8)] = calcDay(date, q); putMonth(m); ops.push(monthOp(m));
+    }
+    var pd = profDoc(); S.data.chalMe = [pd]; ops.push(['set', 'chal/' + S.me, pd]);
+    return FB.batch(ops);
+  };
+  FBOPS.xStart = function (c, d, bd, pub) {
+    var td = today(), ops = [];
+    S.data.chalMe = [{ n: S.me, pub: !!pub, qs: xQsClean(XQ_DEF), need: 5, start: td }];
+    if (bd.s || bd.t || bd.by || body()) {
+      var nb = bodyDoc({ s: bd.s || (+(body() || {}).s || 0), t: bd.t || (+(body() || {}).t || 0), by: bd.by || '' });
+      if (bd.s) nb.w[td] = bd.s;
+      S.data.body = [nb]; ops.push(['set', 'body/' + S.me, nb]);
+      if (bd.s) { var r = dayRec(td), q = JSON.parse(JSON.stringify((r && r.q) || {})); q.q7 = true; var m = monthDoc(td.slice(0, 7)); m.d[td.slice(8)] = calcDay(td, q); putMonth(m); ops.push(monthOp(m)); }
+    }
+    var pd = profDoc(); S.data.chalMe = [pd]; ops.push(['set', 'chal/' + S.me, pd]);
+    return FB.batch(ops);
+  };
+  FBOPS.xSave = function (c, d, p, bd) {
+    S.data.chalMe = [Object.assign({}, cpro(S.me) || {}, p)];
+    var nb = bodyDoc(bd); S.data.body = [nb];
+    var ops = [['set', 'body/' + S.me, nb]], td = today(), r = dayRec(td);
+    if (r) { var m = monthDoc(td.slice(0, 7)); m.d[td.slice(8)] = calcDay(td, r.q || {}); putMonth(m); ops.push(monthOp(m)); }
+    var pd = profDoc(); S.data.chalMe = [pd]; ops.push(['set', 'chal/' + S.me, pd]);
+    return FB.batch(ops);
+  };
+  FBOPS.xQuit = function () { S.data.chalMe = []; return FB.batch([['delete', 'chal/' + S.me]]); };
+  FBOPS.xCheer = function (c, d, to, e, t) {
+    var day = today(), id = day + '_' + S.me + '_' + to, doc = { d: day, by: S.me, to: to, e: e, t: String(t || '').slice(0, 60), uid: FB.uid(), at: nowStamp() };
+    S.data.cheers = xd('cheers').concat([Object.assign({ id: id }, doc)]);
+    lastNews = { what: '응원', title: (e + ' ' + (doc.t || '응원했어요')).slice(0, 60), id: 'chal', to: to };
+    return FB.batch([['set', 'cheers/' + id, doc]]);
+  };
+  FBOPS.xRwAdd = function (c, d, to, lv, t) {
+    var id = FB.newId(), doc = { to: to, lv: lv, t: String(t).slice(0, 60), by: S.me, at: nowStamp(), got: false };
+    S.data.rewards = rewards().concat([Object.assign({ id: id }, doc)]);
+    return FB.batch([['set', 'rewards/' + id, doc]]);
+  };
+  FBOPS.xRwGot = function (c, d, id) { var r = rwById(id); if (!r) return Promise.resolve(); r.got = !r.got; return FB.batch([['update', 'rewards/' + id, { got: r.got }]]); };
+  FBOPS.xRwDel = function (c, d, id) { S.data.rewards = rewards().filter(function (x) { return x.id !== id; }); return FB.batch([['delete', 'rewards/' + id]]); };
+
+  // 실시간 목록이 바뀔 때: 받은 응원 경험치를 그날 기록에 반영하고, 가족에게 보이는 요약(레벨·오늘 진행)을 맞춤
+  function chalSync() {
+    clearTimeout(xSyncT);
+    xSyncT = setTimeout(function () {
+      if (!FB || S.chalErr || !S.me || !xGot.chalMe || !xGot.days || !xGot.cheers || pending) return;
+      var p = cpro(S.me); if (!p) return;
+      var td = today(), months = {}, ops = [];
+      for (var i = 0; i <= 30; i++) {
+        var d = addDays(td, -i), c = Math.min(3, cheersTo(S.me, d).length), r = dayRec(d);
+        if ((r ? (+r.c || 0) : 0) === c) continue;
+        var ym = d.slice(0, 7), m = months[ym] || (months[ym] = monthDoc(ym));
+        putMonth(m); m.d[d.slice(8)] = calcDay(d, r ? r.q || {} : {});
+      }
+      Object.keys(months).forEach(function (ym) { putMonth(months[ym]); ops.push(monthOp(months[ym])); });
+      var np = profDoc();
+      if (ops.length || !profSame(p, np)) { S.data.chalMe = [np]; ops.push(['set', 'chal/' + S.me, np]); }
+      if (!ops.length) return;
+      FB.batch(ops).catch(function () {});
+      if ((S.view === 'chal' && !xHold() && !typing()) || S.view === 'home') render(true);
+    }, 1200);
+  }
+  // 입력 중인 칸이 있으면 화면을 다시 그리지 않음
+  function xHold() {
+    if (S.view === 'xset') return true;
+    return Array.prototype.some.call(document.querySelectorAll('#xstartform input:not([type=checkbox]),#xrform input,#xcform input,#xwform input'), function (i) { return i.value; });
+  }
+
+  /* ── 레벨 업 ── 이 휴대폰에서 본 가장 높은 레벨보다 오르면 한 번 축하 */
+  function xLvCheck() {
+    if (!S.me || !cpro(S.me) || !xGot.days || document.querySelector('.xlvup')) return;
+    var s = chalStats(), key = 'fc_xlv_' + S.me, was = +(store(key) || 0);
+    if (!was || s.lv < was) { if (!was) store(key, String(s.lv)); return; }
+    if (s.lv > was) { store(key, String(s.lv)); xLvUp(was, s.lv); }
+  }
+  function xLvUp(old, lv) {
+    var grow = stageOf(lv) > stageOf(old), el = document.createElement('div'), cf = '', i;
+    for (i = 0; i < 22; i++) cf += '<i class="cf" style="left:' + (3 + i * 4.4).toFixed(1) + '%;background:' + ['#F4C430', '#E0548E', '#3F78E0', '#3E9E5C', '#E8743B'][i % 5] + ';animation-delay:' + ((i % 7) * 0.11).toFixed(2) + 's"></i>';
+    var rw = rewards().filter(function (r) { return r.to === S.me && !r.got && r.lv <= lv && r.lv > old; })[0];
+    el.className = 'xlvup'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', '레벨 업');
+    el.innerHTML = '<div class="in">' + cf + '<span class="glow"></span>' + dinoLv(S.me, 170, lv) + '<b class="t1 jua">' + (grow ? '공룡이 자랐어요!' : '레벨 업!') + '</b>' +
+      '<span class="t2">Lv.' + lv + ' · ' + esc(lvTitle(lv, kindOf(S.me))) + '</span><span class="t3">' + (rw ? '🎁 보상을 받을 수 있어요: ' + esc(rw.t) : grow ? '새 모습: ' + XSTAGE[stageOf(lv)][2] : esc(nextStage(lv))) + '</span>' +
+      '<button class="btn" data-act="xlvok">좋아요</button></div>';
+    document.body.appendChild(el);
+    try { if (navigator.vibrate) navigator.vibrate([20, 60, 30]); } catch (e) {}
+  }
+
+  /* ── 홈 카드 ── */
+  function xRing(p) {
+    var r = 18, c = 2 * Math.PI * r;
+    return '<span class="xring" aria-hidden="true"><svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="' + r + '" style="fill:none;stroke:var(--line);stroke-width:5"/>' +
+      '<circle cx="23" cy="23" r="' + r + '" transform="rotate(-90 23 23)" style="fill:none;stroke:var(--main);stroke-width:5;stroke-linecap:round;stroke-dasharray:' + c.toFixed(1) + ';stroke-dashoffset:' + (c * (1 - p / 100)).toFixed(1) + '"/></svg><b>' + (p >= 100 ? '✓' : p + '%') + '</b></span>';
+  }
+  function chalCard() {
+    if (!FB || S.chalErr) return '';
+    var td = today();
+    if (cpro(S.me)) {
+      var s = chalStats(), r = dayRec(td), n = r ? r.n || 0 : 0, t = activeQs().length, cn = cheersTo(S.me, td).length;
+      return '<button class="chatcard xcard" data-act="xopen"><span class="xav">' + dinoLv(S.me, 50, s.lv) + '<em>Lv.' + s.lv + '</em></span><span style="flex:1;min-width:0"><b>오늘의 챌린지</b><small>퀘스트 ' + n + '/' + t +
+        (s.st ? ' · 🔥 ' + s.st + '일 연속' : '') + (cn ? ' · 💌 응원 ' + cn : '') + '</small></span>' + xRing(t ? Math.round(n / t * 100) : 0) + '</button>';
+    }
+    var l = pubs(); if (!l.length) return '';
+    return '<button class="chatcard xcard" data-act="xopen"><span class="heads">' + l.slice(0, 3).map(function (p) { return head(p.n, 38); }).join('') + '</span><span style="flex:1;min-width:0"><b>가족 챌린지</b><small>' +
+      l.map(function (p) { return esc(p.n) + ' Lv.' + (p.lv || 1) + ' · 오늘 ' + (p.td === td ? p.dn || 0 : 0) + '/' + (p.tot || 0); }).join(' · ') + '</small></span><span class="go">응원하기</span></button>';
+  }
+  function chalSetCard() {
+    if (!FB || S.chalErr) return '';
+    var p = cpro(S.me);
+    return '<div class="card"><h3 class="jua">💪 건강 챌린지</h3><p style="margin-bottom:10px">' + (p ? '퀘스트·체중 목표·가족에게 보이기를 바꿀 수 있어요.' : '식단·물·운동을 하루 퀘스트로 체크하면 경험치가 쌓이고 내 공룡이 자라요. 체중 목표도 정할 수 있어요.') +
+      '</p><button class="btn line" data-act="' + (p ? 'xset' : 'xopen') + '">' + (p ? '챌린지 설정' : '챌린지 시작하기') + '</button></div>';
+  }
+
+  /* ── 챌린지 화면 ── */
+  var XCHK = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 12.5l4.2 4.2 8.8-9.4"/></svg>';
+  function renderChal() {
+    var p = FB && !S.chalErr && cpro(S.me);
+    var h = '<header class="top" style="align-items:center"><div><small>식단·물·운동 퀘스트로 내 공룡 키우기</small><h1 class="jua">건강 챌린지</h1></div>' +
+      (p ? '<button class="iconbtn xsetbtn" data-act="xset">목표·퀘스트</button>' : '') + '</header><main style="padding-top:10px">';
+    if (!FB) return h + '<div class="card"><p>실시간 연결이 켜진 앱에서만 쓸 수 있어요.</p></div></main>';
+    if (S.chalErr) return h + '<div class="card"><h3 class="jua">조금만 기다려 주세요</h3><p>건강 챌린지는 관리자가 서버를 새 버전으로 올리면 바로 쓸 수 있어요.</p></div></main>';
+    if (!p) return h + xIntro() + xFam() + '</main>';
+    return h + xHero() + xQuests() + xWeight() + xWeek() + xFam() + xInbox() + xRewards() + xBadges() + '</main>';
+  }
+  function xHero() {
+    var s = chalStats(), pct = Math.round(s.cur / s.need * 100), nx = nextStage(s.lv);
+    return '<section class="xhero"><div class="xh-l"><span class="k">' + esc(lvTitle(s.lv, kindOf(S.me))) + ' · ' + esc(S.me) + '</span><span class="lv jua">Lv.' + s.lv + '</span>' +
+      '<div class="xbar" role="progressbar" aria-label="다음 레벨까지" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><i style="width:' + pct + '%"></i></div>' +
+      '<span class="xp">' + s.cur + ' / ' + s.need + ' XP · 다음 레벨까지 ' + (s.need - s.cur) + '</span>' + (nx ? '<span class="xp" style="opacity:.8">🌟 ' + esc(nx) + '</span>' : '') + '</div>' +
+      '<div class="xh-r">' + dinoLv(S.me, 128, s.lv, false) + '</div></section>' +
+      '<div class="xstats"><div><b class="jua">🔥 ' + s.st + '일</b><small>연속 성공</small></div><div><b class="jua">+' + s.todayX + '</b><small>오늘 경험치</small></div><div><b class="jua">' + s.monOk + '일</b><small>이번 달 성공</small></div></div>';
+  }
+  function xCups(v, g) { var h = '<span class="cups" aria-hidden="true">'; for (var i = 0; i < Math.min(g, 12); i++) h += '<i class="' + (i < v ? 'on' : '') + '"></i>'; return h + '</span>'; }
+  function xQRow(q, rec) {
+    var v = qVal(q, rec), done = qDone(q, rec), right;
+    if (q.k === 'n') right = '<span class="xstep"><button type="button" data-xn="' + q.id + '|-1" aria-label="' + esc(q.t) + ' 하나 빼기">−</button><b aria-label="' + v + '번">' + v + '</b><button type="button" data-xn="' + q.id + '|1" aria-label="' + esc(q.t) + ' 하나 더하기">+</button></span>';
+    else right = '<button type="button" class="xck' + (done ? ' on' : '') + (q.k === 'w' ? ' auto' : '') + '" data-xq="' + q.id + '" aria-pressed="' + done + '" aria-label="' + esc(q.t) + (done ? ' 완료' : ' 체크하기') + '">' + XCHK + '</button>';
+    var sub = q.k === 'n' ? xCups(v, q.g) : (q.h || XHINT[q.c]) ? '<small>' + esc(q.h || XHINT[q.c]) + '</small>' : '';
+    return '<div class="xq' + (done ? ' done' : '') + '"><span class="xe xc-' + esc(q.c) + '" aria-hidden="true">' + esc(q.e) + '</span><span class="xt"><b>' + esc(q.t) + (q.k === 'n' ? ' <span style="font-weight:500;color:var(--mute);font-size:12px">' + v + '/' + q.g + '</span>' : '') + '</b>' + sub + '</span><span class="xx">+' + q.x + '</span>' + right + '</div>';
+  }
+  function xQuests() {
+    var date = addDays(today(), S.xDay || 0), rec = dayRec(date), qs = activeQs(), n = 0;
+    qs.forEach(function (q) { if (qDone(q, rec)) n++; });
+    var need = needOf(), left = qs.length - n;
+    return '<section class="sec"><h2 class="jua">' + (S.xDay ? '어제의 퀘스트' : '오늘의 퀘스트') + '<span>' + n + ' / ' + qs.length + (n >= need ? ' · 성공 🎉' : ' · ' + need + '개 하면 성공') + '</span></h2>' +
+      '<div class="seg xday" role="group" aria-label="날짜"><button type="button" data-xday="0" class="' + (S.xDay ? '' : 'on') + '">오늘 ' + mdShort(today()) + '</button><button type="button" data-xday="-1" class="' + (S.xDay ? 'on' : '') + '">어제 ' + mdShort(addDays(today(), -1)) + ' 고치기</button></div>' +
+      '<div class="list">' + qs.map(function (q) { return xQRow(q, rec); }).join('') +
+      '<p class="xbonus' + (left ? '' : ' done') + '"><span>' + (left ? '🎁 모두 하면 보너스 +' + XBONUS + ' XP' : '🎉 모두 성공! 보너스 +' + XBONUS + ' XP') + '</span><span>' + (left ? left + '개 남았어요' : '') + '</span></p></div></section>';
+  }
+  function xChart() {
+    var l = wLog(), b = body(); if (l.length < 2) return '';
+    var from = addDays(today(), -29), pts = l.filter(function (p) { return p[0] >= from; }); if (pts.length < 2) pts = l.slice(-10);
+    var t = b && +b.t, vals = pts.map(function (p) { return p[1]; }); if (t) vals.push(t);
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals); if (hi - lo < 1.2) { var mid = (hi + lo) / 2; hi = mid + 0.6; lo = mid - 0.6; }
+    var W = 320, H = 104, L = 8, R = 44, T = 12, B = 20, d0 = pts[0][0], span = Math.max(1, diffDays(d0, pts[pts.length - 1][0]));
+    function X(d) { return (L + (W - L - R) * diffDays(d0, d) / span).toFixed(1); }
+    function Y(v) { return (T + (H - T - B) * (hi - v) / (hi - lo)).toFixed(1); }
+    var line = pts.map(function (p) { return X(p[0]) + ',' + Y(p[1]); }), last = pts[pts.length - 1];
+    var h = '<svg class="xchart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="최근 체중 그래프: ' + fmtKg(pts[0][1]) + 'kg에서 ' + fmtKg(last[1]) + 'kg">';
+    if (t && t >= lo && t <= hi) h += '<line x1="' + L + '" x2="' + (W - R + 4) + '" y1="' + Y(t) + '" y2="' + Y(t) + '" style="stroke:var(--sun);stroke-width:1.5;stroke-dasharray:4 4"/><text x="' + (W - R + 8) + '" y="' + (+Y(t) + 4) + '" style="fill:var(--sun);font-size:11px;font-weight:700">목표</text>';
+    h += '<path d="M' + X(pts[0][0]) + ',' + (H - B) + ' L' + line.join(' L') + ' L' + X(last[0]) + ',' + (H - B) + ' Z" style="fill:var(--main);opacity:.12"/>' +
+      '<polyline points="' + line.join(' ') + '" style="fill:none;stroke:var(--main);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>' +
+      pts.map(function (p) { return '<circle cx="' + X(p[0]) + '" cy="' + Y(p[1]) + '" r="2.4" style="fill:var(--card);stroke:var(--main);stroke-width:1.6"/>'; }).join('') +
+      '<circle cx="' + X(last[0]) + '" cy="' + Y(last[1]) + '" r="4.5" style="fill:var(--main)"/>' +
+      '<text x="' + (+X(last[0]) + 7) + '" y="' + (+Y(last[1]) + 4) + '" style="fill:var(--ink);font-size:12px;font-weight:800">' + fmtKg(last[1]) + '</text>' +
+      '<text x="' + L + '" y="' + (H - 4) + '" style="fill:var(--mute);font-size:11px">' + mdShort(d0) + '</text><text x="' + (W - R) + '" y="' + (H - 4) + '" text-anchor="end" style="fill:var(--mute);font-size:11px">' + mdShort(last[0]) + '</text></svg>';
+    return h;
+  }
+  function xPace(n, t, by) {
+    if (n == null || !t) return null;
+    var rem = Math.abs(n - t);
+    if (rem < 0.05) return ['🏁 목표 체중에 도착했어요! 이제는 지금 체중을 지키는 게 목표예요.', ''];
+    if (by && by > today()) {
+      var per = rem / (diffDays(today(), by) / 7);
+      if (per > 1) return ['목표 날짜까지 일주일에 ' + per.toFixed(1) + 'kg씩 바뀌어야 해서 조금 빨라요. 일주일에 0.5~1kg 정도가 몸에 무리가 없어요. 목표 날짜를 조금 늦춰 보세요.', 'warn'];
+      return ['목표 날짜까지 일주일에 ' + per.toFixed(1) + 'kg 정도씩이면 돼요. 무리 없는 속도예요.', ''];
+    }
+    return ['목표까지 ' + fmtKg(rem) + 'kg 남았어요. 일주일에 0.5~1kg 정도씩 천천히 가면 돼요.', ''];
+  }
+  function xWeight() {
+    var b = body(), date = addDays(today(), S.xDay || 0), lbl = S.xDay ? '어제' : '오늘';
+    var h = '<section class="sec"><h2 class="jua">체중 목표<span class="xlock">🔒 나만 보여요</span></h2><div class="card xw">';
+    if (!b || !+b.t) return h + '<p>목표 체중을 정하면 진행률과 그래프를 보여 드려요. 몇 kg인지는 가족에게 보이지 않아요.</p><button class="btn line" data-act="xset">목표 정하기</button></div></section>';
+    var n = wNow(), s = wStart(), t = +b.t, pct = Math.max(0, goalPct()), ch = n != null && s != null ? n - s : 0, cur = (b.w || {})[date];
+    h += '<div class="xw-top"><div class="now"><small>지금</small><b class="jua">' + (n == null ? '-' : fmtKg(n)) + '<em>kg</em></b></div>' +
+      '<div class="d"><b class="' + (ch < -0.05 ? 'down' : ch > 0.05 ? 'up' : '') + '">' + (ch < -0.05 ? '−' : ch > 0.05 ? '+' : '') + fmtKg(Math.abs(ch)) + '</b><small>시작보다</small></div>' +
+      '<div class="d"><b>' + (n == null ? '-' : fmtKg(Math.abs(n - t))) + '</b><small>목표까지</small></div></div>' +
+      '<div class="xtrack" role="progressbar" aria-label="체중 목표 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><i style="width:' + pct + '%"></i><span class="xmark" style="left:' + pct + '%">' + head(S.me, 30) + '</span><span class="xflag" aria-hidden="true">🏁</span></div>' +
+      '<div class="xw-row"><span>시작 ' + (s == null ? '-' : fmtKg(s)) + 'kg</span><span><b style="color:var(--main)">' + pct + '%</b></span><span>목표 ' + fmtKg(t) + 'kg' + (b.by ? ' · ' + mdShort(b.by) : '') + '</span></div>' + xChart();
+    var pc = xPace(n, t, b.by); if (pc) h += '<p class="xhint' + (pc[1] ? ' warn' : '') + '">' + pc[0] + '</p>';
+    else h += '<p class="xhint">첫 체중을 적어 보세요. 매일 같은 시간(아침 공복)에 재면 그래프가 정확해요.</p>';
+    h += '<form id="xwform" class="xw-in" autocomplete="off"><label class="sr" for="xw_in">' + lbl + ' 체중</label><input class="in1" id="xw_in" inputmode="decimal" enterkeyhint="done" placeholder="' + lbl + ' 체중 (예: 63.4)"><button type="submit">' + (cur ? '고치기' : '기록') + '</button></form>';
+    if (cur) h += '<div class="sub2" style="margin-top:-4px">' + lbl + ' ' + fmtKg(cur) + 'kg 적었어요 <button type="button" data-act="xwdel">지우기</button></div>';
+    return h + '</div></section>';
+  }
+  function xWeek() {
+    var td = today(), d0 = addDays(td, -parse(td).getDay()), cells = '', ok = 0;
+    for (var i = 0; i < 7; i++) {
+      var d = addDays(d0, i), r = dayRec(d), fut = d > td, cls = fut ? 'fut' : r && r.ok ? 'ok' : r && r.n ? 'part' : '';
+      if (r && r.ok) ok++;
+      cells += '<div class="' + cls + (d === td ? ' td' : '') + '"><small>' + DOW[i] + '</small><i aria-label="' + mdShort(d) + (r && r.ok ? ' 성공' : r && r.n ? ' ' + r.n + '개' : '') + '">' + (r && r.ok ? (r.all ? '★' : '✓') : r && r.n ? r.n : '') + '</i></div>';
+    }
+    return '<section class="sec"><h2 class="jua">이번 주<span>성공 ' + ok + '일 · ★는 모두 성공</span></h2><div class="card xweek">' + cells + '</div></section>';
+  }
+  function xFam() {
+    var l = pubs(), td = today(), h = '<section class="sec"><h2 class="jua">가족 챌린지<span>응원하면 +' + XCHEER + ' 경험치</span></h2><div class="list">';
+    if (!l.length) h += '<div class="empty" style="padding:16px">아직 같이 하는 가족이 없어요.<br>가족에게도 권해 보세요!</div>';
+    l.forEach(function (p) {
+      var dn = p.td === td ? p.dn || 0 : 0, tot = p.tot || 0, sent = cheerSent(p.n), open = S.xc && S.xc.to === p.n;
+      h += '<div class="xf">' + head(p.n, 42) + '<span class="xt"><b>' + esc(p.n) + ' · Lv.' + (p.lv || 1) + '</b><small>' + esc(lvTitle(p.lv || 1, kindOf(p.n))) + ' · 오늘 ' + dn + '/' + tot + (p.st ? ' · 🔥' + p.st + '일' : '') + (p.pct >= 0 ? ' · 목표 ' + p.pct + '%' : '') + '</small>' +
+        '<span class="xmini"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></span></span>' +
+        '<button type="button" class="xcheer' + (sent ? ' sent' : open ? ' on' : '') + '" data-xc="' + esc(p.n) + '" aria-expanded="' + !!open + '">' + (sent ? '응원함 ✓' : '👏 응원') + '</button></div>';
+      if (open) h += xComposer(p.n, sent);
+      if (S.xr && S.xr.to === p.n) h += xRwForm(p.n);
+    });
+    return h + '</div></section>';
+  }
+  function xComposer(to, sent) {
+    var c = S.xc;
+    if (sent) return '<div class="xcomp"><small style="color:var(--mute)">오늘은 ' + esc(to) + '님에게 응원을 보냈어요 💌 내일 또 보낼 수 있어요.</small><button type="button" class="lnk" data-xrto="' + esc(to) + '">🎁 ' + esc(to) + '님에게 레벨 보상 걸기</button></div>';
+    return '<div class="xcomp"><div class="emo" role="group" aria-label="응원 그림">' + XEMO.map(function (e) { return '<button type="button" data-xce="' + e + '" class="' + (c.e === e ? 'on' : '') + '" aria-pressed="' + (c.e === e) + '">' + e + '</button>'; }).join('') + '</div>' +
+      '<div class="msgs">' + XMSG.map(function (m) { return '<button type="button" data-xcm="' + esc(m) + '" class="' + (c.t === m ? 'on' : '') + '">' + esc(m) + '</button>'; }).join('') + '</div>' +
+      '<form id="xcform" autocomplete="off"><label class="sr" for="xc_t">응원 한마디</label><input class="in1" id="xc_t" maxlength="40" placeholder="한마디 (선택)" value="' + esc(c.t) + '"><button type="submit">보내기</button></form>' +
+      '<button type="button" class="lnk" data-xrto="' + esc(to) + '">🎁 ' + esc(to) + '님에게 레벨 보상 걸기</button></div>';
+  }
+  function xWhen(at) { var d = String(at || '').slice(0, 10), t = String(at || '').slice(11, 16); return (d === today() ? '오늘 ' : d === addDays(today(), -1) ? '어제 ' : mdShort(d) + ' ') + t; }
+  function xInbox() {
+    var from = addDays(today(), -6), l = cheersTo(S.me).filter(function (c) { return c.d >= from; }).sort(function (a, b) { return a.at < b.at ? 1 : -1; }).slice(0, 6);
+    if (!l.length) return '';
+    return '<section class="sec"><h2 class="jua">받은 응원<span>최근 7일</span></h2><div class="list">' + l.map(function (c) {
+      return '<div class="xgot">' + head(c.by, 34) + '<p><b>' + esc(c.by) + '</b> ' + esc(c.e) + ' ' + esc(c.t || '응원했어요') + '<small>' + xWhen(c.at) + ' · +' + XCHEER + ' XP</small></p></div>';
+    }).join('') + '</div></section>';
+  }
+  function xRwForm(to) {
+    var lv = (to === S.me ? chalStats().lv : ((cpro(to) || {}).lv || 1)), o = '';
+    for (var l = lv + 1; l <= lv + 30; l++) o += '<option value="' + l + '"' + (l === lv + 3 ? ' selected' : '') + '>Lv.' + l + '이 되면' + (l === lv + 1 ? ' (다음 레벨)' : '') + '</option>';
+    return '<form id="xrform" class="xrform" autocomplete="off" data-to="' + esc(to) + '"><b style="font-size:14px">' + (to === S.me ? '🎁 나에게 주는 선물' : '🎁 ' + esc(to) + '님에게 거는 레벨 보상') + '</b>' +
+      '<label class="sr" for="xr_lv">받는 레벨</label><select class="sel" id="xr_lv">' + o + '</select><label class="sr" for="xr_t">보상</label><input class="in1" id="xr_t" maxlength="40" placeholder="예: 새 운동화, 맛있는 저녁 한 끼">' +
+      '<div class="brow"><button type="button" class="btn line" data-act="xrcancel" style="height:48px">취소</button><button type="submit">보상 걸기</button></div></form>';
+  }
+  function xRewards() {
+    var lv = chalStats().lv, l = rewards().filter(function (r) { return r.to === S.me; }).sort(function (a, b) { return (a.got - b.got) || (a.lv - b.lv); });
+    var h = '<section class="sec"><h2 class="jua">레벨 보상<span>레벨이 오르면 받아요</span></h2><div class="list">';
+    if (!l.length && !(S.xr && S.xr.to === S.me)) h += '<div class="empty" style="padding:14px 16px">아직 걸린 보상이 없어요.<br>가족에게 부탁하거나, 나에게 선물을 걸어 보세요.</div>';
+    l.forEach(function (r) {
+      var ready = lv >= r.lv && !r.got;
+      h += '<div class="xr' + (ready ? ' ready' : r.got ? ' got' : '') + '"><span class="xe" aria-hidden="true">🎁</span><span class="xt"><b>' + esc(r.t) + '</b><small>Lv.' + r.lv + '이 되면 · ' + (r.by === S.me ? '나에게 주는 선물' : esc(r.by) + '님이 걸었어요') +
+        (r.got ? ' · 받았어요' : ready ? ' · 받을 수 있어요!' : ' · ' + (r.lv - lv) + '레벨 남음') + '</small></span>' +
+        (ready ? '<button type="button" class="act" data-xrgot="' + esc(r.id) + '">받았어요</button>' : '') +
+        '<button type="button" class="del" data-xrdel="' + esc(r.id) + '" aria-label="' + esc(r.t) + ' 보상 지우기">' + ic('trash', 18) + '</button></div>';
+    });
+    h += S.xr && S.xr.to === S.me ? xRwForm(S.me) : '<button type="button" class="xadd" data-xrto="' + esc(S.me) + '">＋ 나에게 보상 걸기</button>';
+    return h + '</div></section>';
+  }
+  function xBadgeList() {
+    var s = chalStats(), byId = {}, cnt = { any: 0, all: 0, f: 0, m: 0, w: 0 };
+    myQs().forEach(function (q) { byId[q.id] = q; });
+    allDays().forEach(function (p) {
+      var r = p[1]; if ((r.n || 0) > 0) cnt.any++; if (r.all) cnt.all++;
+      Object.keys(r.q || {}).forEach(function (id) { var q = byId[id]; if (q && qDone(q, r) && cnt[q.c] !== undefined) cnt[q.c]++; });
+    });
+    var wl = wLog().length, gp = goalPct();
+    function pr(a, b) { return Math.min(a, b) + '/' + b; }
+    return [['🌱', '첫 걸음', '퀘스트 첫 성공', cnt.any >= 1, '퀘스트 1개 하기'], ['🔥', '3일 연속', '3일 연속 성공', s.best >= 3, pr(s.best, 3) + '일'], ['⚡', '일주일 연속', '7일 연속 성공', s.best >= 7, pr(s.best, 7) + '일'],
+      ['🎉', '올 클리어', '하루 모두 성공', cnt.all >= 1, '하루 모두 하기'], ['🥗', '건강식 30번', '식단 퀘스트 30번', cnt.f >= 30, pr(cnt.f, 30)], ['💧', '물 마스터', '물 목표 10일', cnt.w >= 10, pr(cnt.w, 10)],
+      ['🏃', '운동 20번', '운동 퀘스트 20번', cnt.m >= 20, pr(cnt.m, 20)], ['⚖️', '기록왕', '체중 기록 14일', wl >= 14, pr(wl, 14) + '일'], ['🎯', '목표 절반', '체중 목표 50%', gp >= 50, gp < 0 ? '목표를 정하면' : gp + '/50%'],
+      ['🏁', '목표 달성', '체중 목표 100%', gp >= 100, gp < 0 ? '목표를 정하면' : gp + '/100%'], ['👑', 'Lv.10', '레벨 10', s.lv >= 10, 'Lv.' + s.lv + '/10'], ['💌', '응원 10번', '가족 응원 10번', s.cheers >= 10, pr(s.cheers, 10)]];
+  }
+  function xBadges() {
+    var l = xBadgeList(), got = l.filter(function (x) { return x[3]; }).length;
+    return '<section class="sec"><h2 class="jua">배지<span>' + got + ' / ' + l.length + '</span></h2><div class="card xbadges">' + l.map(function (x) {
+      return '<div class="xb' + (x[3] ? '' : ' off') + '"><span aria-hidden="true">' + x[0] + '</span><b>' + x[1] + '</b><small>' + esc(x[3] ? x[2] : x[4]) + '</small></div>';
+    }).join('') + '</div></section>';
+  }
+  function xIntro() {
+    var k = kindOf(S.me), col = colorOf(S.me), cells = '', lbl = '';
+    XSTAGE.forEach(function (st, i) { cells += '<div>' + dinoStage(k, col, 50 + i * 4, i) + '</div>'; lbl += '<div><b>Lv.' + st[1] + '</b><small>' + st[0] + '</small></div>'; });
+    var h = '<div class="xgrow" aria-label="레벨이 오르면 내 공룡이 자라요"><div class="sky"><span class="sun"></span><div class="row">' + cells + '</div></div><div class="ground"></div><div class="lbl2">' + lbl + '</div></div>' +
+      '<div class="card"><h3 class="jua">퀘스트를 하면 내 공룡이 자라요</h3><div class="xsteps">' +
+      '<div><span>✅</span><p style="margin:0"><b>하루 퀘스트</b> — 식단·물·운동을 체크하면 경험치를 받아요. 퀘스트는 마음대로 바꿀 수 있어요.</p></div>' +
+      '<div><span>⭐</span><p style="margin:0"><b>레벨 업</b> — 경험치가 쌓이면 새싹·꽃·메달·왕관이 생겨요. 매일 하면 🔥 연속 기록도 늘어요.</p></div>' +
+      '<div><span>⚖️</span><p style="margin:0"><b>체중 목표</b> — 진행률과 그래프를 보여 드려요. <b>몇 kg인지는 나만 보여요.</b></p></div>' +
+      '<div><span>💌</span><p style="margin:0"><b>가족 응원</b> — 응원을 받으면 +' + XCHEER + ' 경험치. 가족이 레벨 보상도 걸 수 있어요.</p></div></div></div>';
+    if (!S.me || S.me === '가족') return h + '<div class="card"><p>가족이 같이 쓰는 기기에서는 시작할 수 없어요. 내 이름으로 승인받은 휴대폰에서 시작해 주세요.</p></div>';
+    return h + '<form id="xstartform" class="card form" autocomplete="off" style="gap:14px"><h3 class="jua" style="margin:0">체중 목표 <span class="xlock">(선택 · 나중에 정해도 돼요)</span></h3>' +
+      '<div class="two"><div class="f"><label for="xi_s">지금 체중 (kg)</label><input class="in1" id="xi_s" inputmode="decimal" placeholder="예: 66.0"></div><div class="f"><label for="xi_t">목표 체중 (kg)</label><input class="in1" id="xi_t" inputmode="decimal" placeholder="예: 60.0"></div></div>' +
+      '<div class="f"><label for="xi_by">목표 날짜 <span style="font-weight:400;color:var(--mute)">(선택)</span></label><input class="in1" type="date" id="xi_by" min="' + addDays(today(), 7) + '"></div>' +
+      xToggle('xi_pub', '가족에게 내 챌린지 보이기', '레벨·연속 기록·오늘 퀘스트 진행만 보여요. 체중은 안 보여요.', true) +
+      '<button class="btn" type="submit">챌린지 시작하기</button></form>';
+  }
+  function xToggle(id, t, sub, on) { return '<label class="toggle" for="' + id + '"><span><b>' + t + '</b><small>' + sub + '</small></span><span class="sw"><input type="checkbox" id="' + id + '"' + (on ? ' checked' : '') + '><span></span></span></label>'; }
+
+  /* ── 챌린지 설정 ── */
+  function xQEditor(q, i) {
+    return '<div class="xqe' + (q.on ? '' : ' off') + '" data-i="' + i + '"><div class="l1"><select class="sel xqe_e" aria-label="아이콘">' +
+      XICONS.map(function (e) { return '<option' + (e[0] === q.e ? ' selected' : '') + '>' + e[0] + '</option>'; }).join('') + '</select>' +
+      '<input class="in1 xqe_t" maxlength="20" value="' + esc(q.t) + '" aria-label="퀘스트 이름"><span class="sw"><input type="checkbox" class="xqon"' + (q.on ? ' checked' : '') + ' aria-label="' + esc(q.t) + ' 켜기"><span></span></span></div>' +
+      '<div class="l2">' + (q.k === 'w' ? '<span class="auto" style="flex:1">체중을 적으면 저절로 체크돼요</span>' :
+        '<select class="sel xqe_k" aria-label="체크 방식"><option value="c"' + (q.k === 'c' ? ' selected' : '') + '>한 번 체크</option><option value="n"' + (q.k === 'n' ? ' selected' : '') + '>횟수 채우기</option></select>' +
+        (q.k === 'n' ? '<input class="in1 xqe_g" inputmode="numeric" value="' + q.g + '" aria-label="목표 횟수">' : '')) +
+      '<select class="sel xqe_x" aria-label="경험치" style="flex:none;width:84px">' + [5, 10, 15, 20, 25, 30].map(function (x) { return '<option value="' + x + '"' + (x === q.x ? ' selected' : '') + '>+' + x + '</option>'; }).join('') + '</select>' +
+      '<button type="button" class="del" data-xqdel="' + i + '" aria-label="' + esc(q.t) + ' 지우기">' + ic('trash', 18) + '</button></div></div>';
+  }
+  function renderXset() {
+    var b = S.xs, on = S.xq.filter(function (q) { return q.on; }).length || 1, no = '';
+    for (var i = 1; i <= on; i++) no += '<option value="' + i + '"' + (i === Math.min(+b.need || on, on) ? ' selected' : '') + '>퀘스트 ' + i + '개 이상' + (i === on ? ' (모두)' : '') + '</option>';
+    function v(x) { return x ? esc(String(x)) : ''; }
+    return '<div class="subtop"><button data-act="xsetback">취소</button><h1 class="jua">챌린지 설정</h1><button class="go" data-act="xsave">저장</button></div><main style="padding-top:6px"><form id="xsform" class="form" autocomplete="off">' +
+      '<div class="card form" style="gap:14px"><h3 class="jua" style="margin:0">⚖️ 체중 목표 <span class="xlock">🔒 나만 보여요</span></h3>' +
+      '<div class="two"><div class="f"><label for="xs_s">시작 체중 (kg)</label><input class="in1" id="xs_s" inputmode="decimal" value="' + v(b.s) + '" placeholder="예: 66.0"></div><div class="f"><label for="xs_t">목표 체중 (kg)</label><input class="in1" id="xs_t" inputmode="decimal" value="' + v(b.t) + '" placeholder="예: 60.0"></div></div>' +
+      '<div class="two"><div class="f"><label for="xs_by">목표 날짜</label><input class="in1" type="date" id="xs_by" value="' + v(b.by) + '"></div><div class="f"><label for="xs_h">키 (cm, 선택)</label><input class="in1" id="xs_h" inputmode="decimal" value="' + v(b.h) + '" placeholder="예: 162"></div></div>' +
+      '<p class="xhint" id="xs_hint"></p></div>' +
+      '<div class="card form" style="gap:10px"><h3 class="jua" style="margin:0">👀 가족에게 보이기</h3>' +
+      xToggle('xs_pub', '내 챌린지 보이기', '레벨·연속 기록·오늘 퀘스트 진행', b.pub) + xToggle('xs_sh', '체중 목표 진행률(%)도 보이기', '몇 kg인지는 가족 누구에게도 보이지 않아요', b.sh) + '</div>' +
+      '<div class="card form" style="gap:10px"><h3 class="jua" style="margin:0">✅ 퀘스트</h3><p>켜 둔 퀘스트만 하루 목록에 나와요. 이름·아이콘·경험치를 마음대로 바꿔요.</p>' + S.xq.map(xQEditor).join('') +
+      (S.xq.length < 12 ? '<button type="button" class="btn line" data-act="xqadd">＋ 퀘스트 추가</button>' : '') +
+      '<div class="f"><label for="xs_need">하루 성공 기준</label><select class="sel" id="xs_need">' + no + '</select></div></div>' +
+      '<button class="btn" type="submit">저장</button><button type="button" class="btn ghost" data-act="xquit">챌린지 그만두기</button>' +
+      '<p style="margin:0;text-align:center;font-size:12px;color:var(--mute)">그만둬도 기록은 남아 있어서, 다시 시작하면 레벨이 이어져요.</p></form></main>';
+  }
+  function xKeep() {
+    var f = document.getElementById('xsform'); if (!f) return;
+    function g(id) { var e = document.getElementById(id); return e ? (e.type === 'checkbox' ? e.checked : e.value) : ''; }
+    S.xs = { s: g('xs_s'), t: g('xs_t'), by: g('xs_by'), h: g('xs_h'), pub: g('xs_pub'), sh: g('xs_sh'), need: g('xs_need') };
+    Array.prototype.forEach.call(f.querySelectorAll('.xqe'), function (el) {
+      var q = S.xq[+el.dataset.i]; if (!q) return;
+      function s(c) { return el.querySelector(c); }
+      q.e = s('.xqe_e').value; q.c = (XICONS.filter(function (x) { return x[0] === q.e; })[0] || [0, 'e'])[1]; if (q.k === 'w') q.c = 'b';
+      q.t = s('.xqe_t').value.slice(0, 20); q.on = s('.xqon').checked; q.x = +s('.xqe_x').value;
+      if (s('.xqe_k')) q.k = s('.xqe_k').value;
+      if (s('.xqe_g')) q.g = Math.max(2, Math.min(30, parseInt(s('.xqe_g').value, 10) || 8));
+      if (q.k === 'n' && q.g < 2) q.g = 8;
+    });
+  }
+  function xsHint() {
+    var el = document.getElementById('xs_hint'); if (!el) return;
+    var s = xNum(S.xs.s), t = xNum(S.xs.t), hc = xNum(S.xs.h), n = wNow() != null ? wNow() : s, msg = [], warn = false;
+    if (t && hc >= 100) { var bmi = t / Math.pow(hc / 100, 2); if (bmi < 18.5) { warn = true; msg.push('목표 체중이 저체중 범위(BMI ' + bmi.toFixed(1) + ')예요. 건강을 위해 목표를 다시 생각해 보세요.'); } else msg.push('목표 체중의 BMI는 ' + bmi.toFixed(1) + '예요.'); }
+    var pc = xPace(n || null, t, S.xs.by); if (pc) { msg.push(pc[0]); if (pc[1]) warn = true; }
+    el.textContent = msg.join(' ') || '목표 체중과 날짜를 적으면 일주일에 얼마씩 바뀌면 되는지 알려 드려요.';
+    el.className = 'xhint' + (warn ? ' warn' : '');
+  }
+  function xSaveSet() {
+    xKeep();
+    var x = S.xs, s = xNum(x.s), t = xNum(x.t), h = xNum(x.h);
+    if (x.s && !(s >= 20 && s <= 300)) { toast('시작 체중을 확인해 주세요. (예: 66.5)'); return; }
+    if (x.t && !(t >= 20 && t <= 300)) { toast('목표 체중을 확인해 주세요. (예: 60)'); return; }
+    if (x.h && !(h >= 100 && h <= 230)) { toast('키를 확인해 주세요. (예: 162)'); return; }
+    if (S.xq.some(function (q) { return !q.t.trim(); })) { toast('퀘스트 이름을 적어 주세요.'); return; }
+    var qs = xQsClean(S.xq.map(function (q) { q.t = q.t.trim(); return q; })), on = qs.filter(function (q) { return q.on; }).length;
+    if (!on) { toast('퀘스트를 하나 이상 켜 주세요.'); return; }
+    if (on > 10) { toast('켜 둘 수 있는 퀘스트는 10개까지예요.'); return; }
+    S.view = 'chal'; S.xq = null;
+    quick(function () {}, 'xSave', [S.code, S.dev, { qs: qs, need: Math.max(1, Math.min(on, +x.need || on)), pub: !!x.pub }, { s: s, t: t, by: x.by || '', h: h, sh: !!x.sh }]);
+    window.scrollTo(0, 0); toast('저장했어요');
+  }
+
+  /* ── 누르기 ── */
+  function xTap(id) {
+    var q = myQs().filter(function (x) { return x.id === id; })[0]; if (!q) return;
+    if (q.k === 'w') { var inp = document.getElementById('xw_in'); if (inp) { inp.scrollIntoView({ block: 'center' }); inp.focus(); } else { toast('체중 목표를 먼저 정해 주세요'); } return; }
+    var date = addDays(today(), S.xDay || 0), r = dayRec(date), qv = JSON.parse(JSON.stringify((r && r.q) || {}));
+    qv[id] = !qv[id]; xCommit(date, qv, qv[id] ? q.x : 0, id);
+  }
+  function xStep(id, dlt) {
+    var q = myQs().filter(function (x) { return x.id === id; })[0]; if (!q) return;
+    var date = addDays(today(), S.xDay || 0), r = dayRec(date), qv = JSON.parse(JSON.stringify((r && r.q) || {})), was = +qv[id] || 0;
+    qv[id] = Math.max(0, Math.min(99, was + dlt)); if (qv[id] === was) return;
+    xCommit(date, qv, was < q.g && qv[id] >= q.g ? q.x : 0, id);
+  }
+  function xCommit(date, qv, gain, bump) {
+    var before = dayRec(date), wasAll = !!(before && before.all), wasOk = !!(before && before.ok);
+    S.xBump = bump;
+    quick(function () {}, 'xDay', [S.code, S.dev, date, qv]);
+    var after = dayRec(date) || {};
+    try { if (navigator.vibrate) navigator.vibrate(12); } catch (e) {}
+    if (after.all && !wasAll) toast('🎉 모두 성공! 보너스 +' + XBONUS + ' XP');
+    else if (after.ok && !wasOk) toast('🔥 오늘 성공! +' + gain + ' XP');
+    else if (gain) toast('+' + gain + ' XP');
+  }
+  function afterChal() {
+    if (S.xBump) { var bb = document.querySelector('[data-xq="' + S.xBump + '"],[data-xn="' + S.xBump + '|1"]'); if (bb) bb.classList.add('xbump'); S.xBump = ''; }
+    if (S.view === 'xset') xsHint();
+    xLvCheck();
+  }
+  function xOpen(back) { S.xBack = back || S.view; S.xDay = 0; S.xc = null; S.xr = null; S.view = 'chal'; render(); }
+
+  document.addEventListener('click', function (ev) {
+    var lv = ev.target.closest('.xlvup');
+    if (lv && (ev.target === lv || ev.target.closest('[data-act="xlvok"]'))) { lv.parentNode.removeChild(lv); return; }
+    var b = ev.target.closest('button'); if (!b) return;
+    var ds = b.dataset;
+    if (ds.xq) { xTap(ds.xq); return; }
+    if (ds.xn) { var pp = ds.xn.split('|'); xStep(pp[0], +pp[1]); return; }
+    if (ds.xday !== undefined) { S.xDay = +ds.xday; render(true); return; }
+    if (ds.xc !== undefined) { var ci = document.getElementById('xc_t'); S.xc = S.xc && S.xc.to === ds.xc ? null : { to: ds.xc, e: '👏', t: '' }; if (ci && S.xc) S.xc.t = ''; S.xr = null; render(true); return; }
+    if (ds.xce) { if (S.xc) { var t1 = document.getElementById('xc_t'); if (t1) S.xc.t = t1.value; S.xc.e = ds.xce; render(true); } return; }
+    if (ds.xcm) { if (S.xc) { S.xc.t = ds.xcm; render(true); } return; }
+    if (ds.xrto !== undefined) { S.xr = { to: ds.xrto }; if (ds.xrto !== S.me) S.xc = null; render(true); var rt = document.getElementById('xr_t'); if (rt) rt.focus(); return; }
+    if (ds.xrgot) { quick(function () {}, 'xRwGot', [S.code, S.dev, ds.xrgot]); toast('축하해요! 🎉'); return; }
+    if (ds.xrdel) { var rr = rwById(ds.xrdel); if (rr && confirm('\'' + rr.t + '\' 보상을 지울까요?')) quick(function () {}, 'xRwDel', [S.code, S.dev, ds.xrdel]); return; }
+    if (ds.xqdel !== undefined) { xKeep(); var dq = S.xq[+ds.xqdel]; if (dq && confirm('\'' + dq.t + '\' 퀘스트를 지울까요? (그동안 받은 경험치는 그대로예요)')) { S.xq.splice(+ds.xqdel, 1); var y0 = window.scrollY; app.innerHTML = renderXset(); window.scrollTo(0, y0); xsHint(); } return; }
+    switch (ds.act) {
+      case 'xopen': xOpen(); break;
+      case 'xback': S.view = S.xBack && S.xBack !== 'chal' && S.xBack !== 'xset' ? S.xBack : 'home'; S.xc = null; S.xr = null; render(); break;
+      case 'xset':
+        var p0 = cpro(S.me) || {}, b0 = body() || {};
+        S.xq = JSON.parse(JSON.stringify(myQs()));
+        S.xs = { s: +b0.s || wStart() || '', t: +b0.t || '', by: b0.by || '', h: +b0.h || '', pub: p0.pub !== false, sh: !!b0.sh, need: needOf() };
+        S.view = 'xset'; render(); break;
+      case 'xsetback': S.view = 'chal'; S.xq = null; render(); break;
+      case 'xsave': xSaveSet(); break;
+      case 'xqadd': xKeep(); S.xq.push({ id: 'q' + Date.now().toString(36), e: '✨', t: '', c: 'e', k: 'c', g: 1, x: 10, on: true, h: '' }); app.innerHTML = renderXset(); xsHint();
+        var ins = document.querySelectorAll('#xsform .xqe_t'); if (ins.length) { ins[ins.length - 1].focus(); } break;
+      case 'xquit':
+        if (!confirm('챌린지를 그만둘까요? 가족 화면에서도 사라져요. 기록은 남아 있어서 다시 시작하면 레벨이 이어져요.')) return;
+        S.view = 'chal'; S.xq = null; quick(function () {}, 'xQuit', [S.code, S.dev]); window.scrollTo(0, 0); break;
+      case 'xwdel':
+        var wd = addDays(today(), S.xDay || 0);
+        if (confirm(mdShort(wd) + ' 체중 기록을 지울까요?')) quick(function () {}, 'xWeight', [S.code, S.dev, wd, 0]);
+        break;
+      case 'xrcancel': S.xr = null; render(true); break;
+    }
+  });
+  document.addEventListener('submit', function (ev) {
+    var id = ev.target.id;
+    if (!/^(xwform|xcform|xrform|xstartform|xsform)$/.test(id)) return;
+    ev.preventDefault();
+    if (id === 'xsform') { xSaveSet(); return; }
+    if (id === 'xwform') {
+      var inp = document.getElementById('xw_in'), kg = xNum(inp.value), wd = addDays(today(), S.xDay || 0);
+      if (!(kg >= 20 && kg <= 300)) { toast('체중을 숫자로 적어 주세요. (예: 63.4)'); return; }
+      inp.value = ''; inp.blur();
+      var prev = wNow();
+      quick(function () {}, 'xWeight', [S.code, S.dev, wd, kg]);
+      toast(prev != null && kg < prev ? '기록했어요 · 지난번보다 ' + fmtKg(prev - kg) + 'kg 줄었어요 👏' : '기록했어요');
+      return;
+    }
+    if (id === 'xcform') {
+      if (!S.xc) return;
+      var to = S.xc.to, tx = (document.getElementById('xc_t').value || '').trim().slice(0, 40), e = S.xc.e;
+      if (cheerSent(to)) { toast('오늘은 이미 응원했어요'); return; }
+      S.xc = null;
+      quick(function () {}, 'xCheer', [S.code, S.dev, to, e, tx]);
+      toast(to + '님에게 응원을 보냈어요 ' + e);
+      return;
+    }
+    if (id === 'xrform') {
+      var rt = document.getElementById('xr_t').value.trim(), rl = +document.getElementById('xr_lv').value, rto = ev.target.dataset.to;
+      if (!rt) { toast('보상 내용을 적어 주세요.'); return; }
+      S.xr = null;
+      quick(function () {}, 'xRwAdd', [S.code, S.dev, rto, rl, rt]);
+      toast('Lv.' + rl + ' 보상을 걸었어요 🎁');
+      return;
+    }
+    if (id === 'xstartform') {
+      var s = xNum(document.getElementById('xi_s').value), t = xNum(document.getElementById('xi_t').value), by = document.getElementById('xi_by').value, pub = document.getElementById('xi_pub').checked;
+      if (s && !(s >= 20 && s <= 300)) { toast('지금 체중을 확인해 주세요. (예: 66.0)'); return; }
+      if (t && !(t >= 20 && t <= 300)) { toast('목표 체중을 확인해 주세요. (예: 60.0)'); return; }
+      quick(function () {}, 'xStart', [S.code, S.dev, { s: s, t: t, by: by }, pub]);
+      window.scrollTo(0, 0);
+      toast('챌린지를 시작했어요! 첫 퀘스트를 체크해 보세요 💪');
+    }
+  });
+  document.addEventListener('input', function (ev) {
+    if (S.view === 'xset' && ev.target.closest && ev.target.closest('#xsform')) { xKeep(); xsHint(); }
+  });
+  document.addEventListener('change', function (ev) {
+    if (S.view !== 'xset' || !ev.target.closest || !ev.target.closest('#xsform')) return;
+    xKeep();
+    if (ev.target.matches('.xqe_k,.xqon')) { var y1 = window.scrollY; app.innerHTML = renderXset(); window.scrollTo(0, y1); }
+    xsHint();
+  });
+
   /* ── 화면 그리기 ── */
   var app = document.getElementById('app');
   function render(keepScroll) {
@@ -820,6 +1628,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     if (S.view === 'edit') { app.innerHTML = renderEdit(); bindEdit(); window.scrollTo(0, 0); return; }
     if (S.view === 'char') { app.innerHTML = renderChar(); if (!keepScroll) window.scrollTo(0, 0); return; }
     if (S.view === 'news') { app.innerHTML = renderNews(); window.scrollTo(0, 0); return; }
+    if (S.view === 'chal' || S.view === 'xset') { app.innerHTML = S.view === 'chal' ? renderChal() + renderTabs() : renderXset(); window.scrollTo(0, keepScroll ? y : 0); afterChal(); return; }
     if (S.view === 'chat') { if (!document.getElementById('chatlist')) { app.innerHTML = renderChat(); S.chatJump = true; } drawChat(); return; }
     if (S.view === 'search') {
       needOld();
@@ -841,12 +1650,14 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     else if (S.view === 'cal') h = renderCal();
     else if (S.view === 'todo') h = renderTodo();
     else h = renderSet();
-    app.innerHTML = h + renderTabs();
+    app.innerHTML = h + (S.view === 'set' && chalTab() ? '' : renderTabs());
     window.scrollTo(0, keepScroll ? y : 0);
+    if (S.view === 'home') xLvCheck();
   }
 
+  function chalTab() { return !!FB && !S.chalErr; }
   function renderTabs() {
-    var t = [['home', '홈'], ['cal', '달력'], ['+', ''], ['todo', '할 일'], ['set', '설정']], nn = newCount();
+    var t = [['home', '홈'], ['cal', '달력'], ['+', ''], ['todo', '할 일'], chalTab() ? ['chal', '챌린지'] : ['set', '설정']], nn = newCount();
     return '<nav class="tabs" aria-label="메뉴"><div class="in">' + t.map(function (x) {
       if (x[0] === '+') return '<button class="plus" data-act="new" aria-label="일정 추가">' + ic('plus', 28, 'var(--onmain)', 2.6) + '</button>';
       var on = S.view === x[0];
@@ -945,6 +1756,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     if (!id) return false;
     if (!S.code || !S.data) { S.pendingOpen = id; return false; }
     if (id === 'chat') { S.pendingOpen = ''; S.chatBack = 'home'; S.view = 'chat'; S.chatJump = true; app.innerHTML = ''; render(); return true; }
+    if (id === 'chal') { S.pendingOpen = ''; S.xBack = 'home'; S.xDay = 0; S.view = 'chal'; render(); return true; }
     var ev = evById(id);
     if (!ev) { S.pendingOpen = id; return false; }
     S.pendingOpen = ''; S.back = 'home'; S.detail = id; S.detailDay = ''; S.view = 'detail'; S.toBottom = commentsOf(id).length > 0; render(); return true;
@@ -1032,12 +1844,13 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     var kid = members().filter(function (m) { return m.name !== '가족'; });
     var peek = kid.length ? kid[kid.length - 1].name : '가족';
     var h = '<header class="top"><div><small>' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + DOW[d.getDay()] + '요일 · ' + esc(S.me) + '</small><h1 class="jua">' + esc(S.data.appName || '우리가족 캘린더') + '</h1></div>' +
-      '<div style="display:flex;align-items:flex-end;gap:2px;flex:none"><span class="peek" style="margin-bottom:-4px">' + dino(peek, 58, true) + '</span>' +
-      '<button class="iconbtn bell" data-act="news" aria-label="새 소식' + (newCount() ? ' ' + newCount() + '개' : '') + '">' + ic('bell', 20) + (newCount() ? '<span class="bdg">' + newCount() + '</span>' : '') + '</button>' +
+      '<div style="display:flex;align-items:flex-end;gap:2px;flex:none">' + (chalTab() ? '' : '<span class="peek" style="margin-bottom:-4px">' + dino(peek, 58, true) + '</span>') +
       '<button class="iconbtn" data-act="search" aria-label="일정 검색">' + ic('search', 20) + '</button>' +
+      '<button class="iconbtn bell" data-act="news" aria-label="새 소식' + (newCount() ? ' ' + newCount() + '개' : '') + '">' + ic('bell', 20) + (newCount() ? '<span class="bdg">' + newCount() + '</span>' : '') + '</button>' +
+      (chalTab() ? '<button class="iconbtn" data-act="opset" aria-label="설정">' + ic('set', 20) + '</button>' : '') +
       (FB ? '' : '<button class="iconbtn" data-act="refresh" aria-label="새로고침">' + ic('refresh', 20) + '</button>') + '</div></header>' + chips() + '<main>';
 
-    h += chatCard();
+    h += chatCard() + chalCard();
     var dd = events().filter(function (e) { return e.dday === 'Y' && visible(e); })
       .map(function (e) { return { e: e, d: nextOcc(e, td) }; }).filter(function (x) { return x.d; })
       .sort(function (a, b) { return a.d < b.d ? -1 : 1; }).slice(0, 2);
@@ -1392,10 +2205,11 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
   }
 
   function renderSet() {
-    return '<header class="top"><div><small>앱 정보와 내 설정</small><h1 class="jua">설정</h1></div></header><main style="padding-top:10px">' +
+    return (chalTab() ? '<div class="subtop"><button data-act="setback" aria-label="뒤로">' + ic('left', 22, 'var(--ink)', 2.2) + '</button><h1 class="jua">설정</h1><span></span></div><main style="padding-top:6px">'
+      : '<header class="top"><div><small>앱 정보와 내 설정</small><h1 class="jua">설정</h1></div></header><main style="padding-top:10px">') +
       '<div class="card" style="display:flex;gap:14px;align-items:center">' + dino(S.me || '가족', 90) +
       '<div style="flex:1;min-width:0"><h3 class="jua" style="margin:0 0 4px">이 기기 · ' + esc(S.me || '-') + '</h3><p>' + esc(uaText()) + '<br>확인 번호 <b>' + tail() + '</b></p></div></div>' +
-      '<button class="btn line" data-act="char">내 캐릭터 바꾸기 (' + esc(charName(kindOf(S.me))) + ')</button>' + pushCard() +
+      '<button class="btn line" data-act="char">내 캐릭터 바꾸기 (' + esc(charName(kindOf(S.me))) + ')</button>' + pushCard() + chalSetCard() +
       '<div class="card"><h3 class="jua">테마</h3><p style="margin-bottom:10px">이 기기에서만 바뀌어요. 가족마다 다른 테마를 써도 돼요.</p><div class="themes" role="group" aria-label="테마 고르기">' +
       THEMES.map(function (t) { var on = S.theme === t[0]; return '<button type="button" data-theme="' + t[0] + '" class="' + (on ? 'on' : '') + '" aria-pressed="' + on + '"><i style="background:linear-gradient(135deg,' + t[3] + ' 50%,' + t[2] + ' 50%)"></i>' + t[1] + '</button>'; }).join('') + '</div></div>' +
       '<div class="card"><h3 class="jua">글씨</h3><p style="margin-bottom:10px">이 기기에서만 바뀌어요.</p>' +
@@ -1623,6 +2437,8 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
       case 'cleardone': var kd = S.todoKind; quick(function (D) { D.todos = D.todos.filter(function (t) { return !(t.kind === kd && t.done); }); }, 'apiClearDone', [S.code, S.dev, kd]); break;
       case 'restart': forget(false); S.stage = ''; render(); break;
       case 'checkwait': load().then(function () { if (S.stage === 'wait') toast('아직 승인 전이에요'); }); break;
+      case 'opset': S.setBack = S.view; S.view = 'set'; render(); break;
+      case 'setback': S.view = S.setBack && S.setBack !== 'set' && S.setBack !== 'char' ? S.setBack : 'home'; render(); break;
       case 'logout':
         if (!confirm('이 기기에서 나갈까요? 다시 쓰려면 가족 코드를 넣고 새로 승인받아야 해요.')) return;
         call('apiLogout', S.code, S.dev).catch(function () {}).then(function () {
