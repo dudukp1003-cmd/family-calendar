@@ -398,6 +398,18 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
 .xbump{animation:xbump .35s}
 
 .xsetbtn{width:auto!important;padding:0 14px;font-size:13px;font-weight:700;color:var(--main);white-space:nowrap}
+
+.xfo{flex:1;min-width:0;display:flex;align-items:center;gap:11px;border:none;background:none;padding:0;text-align:left;color:var(--ink)}
+.xchev{font-size:10px;color:var(--mute);font-weight:400}
+.xfd{padding:4px 12px 14px;border-bottom:2px dashed var(--dash);display:flex;flex-direction:column;gap:8px;background:color-mix(in srgb,var(--main) 5%,var(--card))}
+.xfh{font-size:13px;margin-top:4px}
+.xfqs{display:flex;flex-wrap:wrap;gap:6px}
+.xfq{display:inline-flex;align-items:center;gap:5px;border:1.5px solid var(--line2);background:var(--card);border-radius:14px;padding:5px 10px;font-size:13px;color:var(--mute)}
+.xfq em{font-style:normal}.xfq i{font-style:normal;font-weight:800;font-size:12px}
+.xfq.on{border-color:var(--main);color:var(--ink);background:color-mix(in srgb,var(--main) 10%,var(--card))}.xfq.on i{color:var(--main)}
+.xweek.xsm{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:8px 4px}
+.xweek.xsm i{width:30px;height:30px;font-size:12px}
+.xnote{font-size:12px;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -408,7 +420,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
 <script>
 (function () {
   'use strict';
-  var APP_VER = '3.1.0';
+  var APP_VER = '3.1.1';
   var THEMES = [['auto', '자동(밤엔 어둡게)', '#12161E', '#FFF8EC'], ['dino', '공룡 숲', '#2F7A4A', '#FFF8EC'], ['sea', '바다', '#1F6FA8', '#EEF6FB'], ['berry', '딸기우유', '#C93D6F', '#FFF4F6'], ['night', '밤하늘', '#4FB37C', '#12161E'], ['clean', '깔끔한 흰색', '#2F5DA8', '#F6F7F9']];
   var darkMq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
   function applyTheme(t) {
@@ -938,7 +950,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
       var keep = S.data || {};
       S.data = { me: d.me, appName: d.appName, members: d.members || [], holidays: d.holidays || [], today: d.today,
         events: keep.events || [], comments: keep.comments || [], todos: keep.todos || [], news: keep.news || [],
-        chat: keep.chat || [], reads: keep.reads || [], favs: keep.favs || [], bills: keep.bills || [],
+        chat: keep.chat || [], reads: keep.reads || [], favs: keep.favs || [], bills: keep.bills || [], ver: d.ver || keep.ver || '',
         chal: keep.chal || [], chalMe: keep.chalMe || [], days: keep.days || [], body: keep.body || [], cheers: keep.cheers || [], rewards: keep.rewards || [] };   // 실시간 목록(채팅·읽음·자주 쓰는 품목)도 그대로 유지
       S.me = d.me || ''; S.stage = ''; store('fc_uid', d.uid || '');
       store('fc_cache', JSON.stringify(S.data));
@@ -1121,14 +1133,26 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
   function rewards() { return xd('rewards'); }
   function rwById(id) { return rewards().filter(function (r) { return r.id === id; })[0]; }
   function pubs() { return xd('chal').filter(function (p) { return p.n && p.n !== S.me && memberOf(p.n); }).sort(function (a, b) { return (b.lv || 0) - (a.lv || 0); }); }
+  function srvVer(a, b, c) { var m = /^(\d+)\.(\d+)\.(\d+)/.exec((S.data && S.data.ver) || ''); if (!m) return false; var v = [+m[1], +m[2], +m[3]]; return v[0] !== a ? v[0] > a : v[1] !== b ? v[1] > b : v[2] >= c; }
   function profDoc() {
     var p = cpro(S.me) || {}, s = chalStats(), td = today(), r = dayRec(td), qs = xQsClean(p.qs);
+    var doc = profBase(p, s, td, r, qs);
+    if (srvVer(3, 1, 1)) {
+      var tq = {}, wk = {};
+      qs.forEach(function (q) { if (q.on && r && r.q && q.id in r.q) tq[q.id] = r.q[q.id]; });
+      for (var i = 6; i >= 0; i--) { var d = addDays(td, -i), dr = dayRec(d); if (dr) wk[d] = { n: dr.n || 0, ok: !!dr.ok, all: !!dr.all }; }
+      doc.tq = tq; doc.wk = wk;
+    }
+    return doc;
+  }
+  function profBase(p, s, td, r, qs) {
     return { n: S.me, pub: p.pub !== false, qs: qs, need: needOf(), start: p.start || td, xp: s.xp, lv: s.lv, st: s.st, best: s.best,
       td: td, dn: r ? (r.n || 0) : 0, tot: qs.filter(function (q) { return q.on; }).length, pct: sharePct(), at: nowStamp() };
   }
   function profSame(a, b) {
     if (!a) return false;
-    return ['pub', 'need', 'start', 'xp', 'lv', 'st', 'best', 'td', 'dn', 'tot', 'pct'].every(function (k) { return a[k] === b[k]; }) && JSON.stringify(xQsClean(a.qs)) === JSON.stringify(b.qs);
+    return ['pub', 'need', 'start', 'xp', 'lv', 'st', 'best', 'td', 'dn', 'tot', 'pct'].every(function (k) { return a[k] === b[k]; }) && JSON.stringify(xQsClean(a.qs)) === JSON.stringify(b.qs)
+      && JSON.stringify(a.tq || null) === JSON.stringify(b.tq || null) && JSON.stringify(a.wk || null) === JSON.stringify(b.wk || null);
   }
   function monthOp(doc) { return ['set', 'days/' + S.me + '_' + doc.m, { n: S.me, m: doc.m, d: doc.d }]; }
   function bodyDoc(o) { var b = body() || {}; o = o || {}; return { n: S.me, h: 'h' in o ? o.h : (+b.h || 0), s: 's' in o ? o.s : (+b.s || 0), t: 't' in o ? o.t : (+b.t || 0), by: 'by' in o ? o.by : (b.by || ''), sh: 'sh' in o ? !!o.sh : !!b.sh, w: o.w || JSON.parse(JSON.stringify(b.w || {})) }; }
@@ -1352,13 +1376,32 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     if (!l.length) h += '<div class="empty" style="padding:16px">아직 같이 하는 가족이 없어요.<br>가족에게도 권해 보세요!</div>';
     l.forEach(function (p) {
       var dn = p.td === td ? p.dn || 0 : 0, tot = p.tot || 0, sent = cheerSent(p.n), open = S.xc && S.xc.to === p.n;
-      h += '<div class="xf">' + head(p.n, 42) + '<span class="xt"><b>' + esc(p.n) + ' · Lv.' + (p.lv || 1) + '</b><small>' + esc(lvTitle(p.lv || 1, kindOf(p.n))) + ' · 오늘 ' + dn + '/' + tot + (p.st ? ' · 🔥' + p.st + '일' : '') + (p.pct >= 0 ? ' · 목표 ' + p.pct + '%' : '') + '</small>' +
-        '<span class="xmini"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></span></span>' +
+      var vo = S.xv === p.n;
+      h += '<div class="xf"><button type="button" class="xfo" data-xv="' + esc(p.n) + '" aria-expanded="' + vo + '" aria-label="' + esc(p.n) + ' 챌린지 자세히 보기">' + head(p.n, 42) + '<span class="xt"><b>' + esc(p.n) + ' · Lv.' + (p.lv || 1) + ' <span class="xchev">' + (vo ? '▲' : '▼') + '</span></b><small>' + esc(lvTitle(p.lv || 1, kindOf(p.n))) + ' · 오늘 ' + dn + '/' + tot + (p.st ? ' · 🔥' + p.st + '일' : '') + (p.pct >= 0 ? ' · 목표 ' + p.pct + '%' : '') + '</small>' +
+        '<span class="xmini"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></span></span></button>' +
         '<button type="button" class="xcheer' + (sent ? ' sent' : open ? ' on' : '') + '" data-xc="' + esc(p.n) + '" aria-expanded="' + !!open + '">' + (sent ? '응원함 ✓' : '👏 응원') + '</button></div>';
+      if (vo) h += xFamDetail(p);
       if (open) h += xComposer(p.n, sent);
       if (S.xr && S.xr.to === p.n) h += xRwForm(p.n);
     });
     return h + '</div></section>';
+  }
+  function xFamDetail(p) {
+    var td = today(), qs = xQsClean(p.qs).filter(function (q) { return q.on; }), fresh = p.td === td, tq = fresh ? (p.tq || {}) : {};
+    var h = '<div class="xfd">';
+    if (!p.tq && !p.wk) return h + '<small class="xnote">' + esc(p.n) + '님이 앱을 새 버전으로 열면 자세한 기록이 보여요.</small></div>';
+    h += '<b class="xfh">' + (fresh ? '오늘 한 것' : '오늘은 아직 기록이 없어요') + '</b><div class="xfqs">' + qs.map(function (q) {
+      var v = tq[q.id], done = q.k === 'n' ? (+v || 0) >= q.g : !!v;
+      return '<span class="xfq' + (done ? ' on' : '') + '"><em aria-hidden="true">' + esc(q.e) + '</em>' + esc(q.t) + '<i>' + (q.k === 'n' ? (+v || 0) + '/' + q.g : done ? '✓' : '') + '</i></span>';
+    }).join('') + '</div>';
+    var d0 = addDays(td, -parse(td).getDay()), cells = '';
+    for (var i = 0; i < 7; i++) {
+      var d = addDays(d0, i), r = (p.wk || {})[d], fut = d > td;
+      cells += '<div class="' + (fut ? 'fut' : r && r.ok ? 'ok' : r && r.n ? 'part' : '') + (d === td ? ' td' : '') + '"><small>' + DOW[i] + '</small><i>' + (r && r.ok ? (r.all ? '★' : '✓') : r && r.n ? r.n : '') + '</i></div>';
+    }
+    h += '<b class="xfh">이번 주</b><div class="xweek xsm">' + cells + '</div>';
+    if (p.pct >= 0) h += '<small class="xnote">체중 목표 ' + p.pct + '% 왔어요 (kg은 본인만 보여요)</small>';
+    return h + '</div>';
   }
   function xComposer(to, sent) {
     var c = S.xc;
@@ -1538,6 +1581,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     if (ds.xq) { xTap(ds.xq); return; }
     if (ds.xn) { var pp = ds.xn.split('|'); xStep(pp[0], +pp[1]); return; }
     if (ds.xday !== undefined) { S.xDay = +ds.xday; render(true); return; }
+    if (ds.xv !== undefined) { S.xv = S.xv === ds.xv ? '' : ds.xv; render(true); return; }
     if (ds.xc !== undefined) { var ci = document.getElementById('xc_t'); S.xc = S.xc && S.xc.to === ds.xc ? null : { to: ds.xc, e: '👏', t: '' }; if (ci && S.xc) S.xc.t = ''; S.xr = null; render(true); return; }
     if (ds.xce) { if (S.xc) { var t1 = document.getElementById('xc_t'); if (t1) S.xc.t = t1.value; S.xc.e = ds.xce; render(true); } return; }
     if (ds.xcm) { if (S.xc) { S.xc.t = ds.xcm; render(true); } return; }
