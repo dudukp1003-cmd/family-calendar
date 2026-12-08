@@ -410,6 +410,11 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
 .xweek.xsm{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:8px 4px}
 .xweek.xsm i{width:30px;height:30px;font-size:12px}
 .xnote{font-size:12px;color:var(--mute)}
+
+.xjoin{display:flex;gap:12px;align-items:center}
+.xjoin>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.xjoin b{font-size:16px}.xjoin small{font-size:13px;color:var(--mute)}
+.xjoin .row2{display:flex;gap:8px;margin-top:8px}.xjoin .row2 .btn{height:44px;font-size:14px;flex:1}
 </style>
 </head>
 <body>
@@ -420,7 +425,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
 <script>
 (function () {
   'use strict';
-  var APP_VER = '3.1.1';
+  var APP_VER = '3.1.2';
   var THEMES = [['auto', '자동(밤엔 어둡게)', '#12161E', '#FFF8EC'], ['dino', '공룡 숲', '#2F7A4A', '#FFF8EC'], ['sea', '바다', '#1F6FA8', '#EEF6FB'], ['berry', '딸기우유', '#C93D6F', '#FFF4F6'], ['night', '밤하늘', '#4FB37C', '#12161E'], ['clean', '깔끔한 흰색', '#2F5DA8', '#F6F7F9']];
   var darkMq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
   function applyTheme(t) {
@@ -1285,10 +1290,15 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
   function renderChal() {
     var p = FB && !S.chalErr && cpro(S.me);
     var h = '<header class="top" style="align-items:center"><div><small>식단·물·운동 퀘스트로 내 공룡 키우기</small><h1 class="jua">건강 챌린지</h1></div>' +
-      (p ? '<button class="iconbtn xsetbtn" data-act="xset">목표·퀘스트</button>' : '') + '</header><main style="padding-top:10px">';
+      (p ? '<button class="iconbtn xsetbtn" data-act="xset">목표·퀘스트</button>' : FB && !S.chalErr && pubs().length ? '<button class="iconbtn xsetbtn" data-act="xintro">' + (S.xIntro ? '접기' : '설명') + '</button>' : '') + '</header><main style="padding-top:10px">';
     if (!FB) return h + '<div class="card"><p>실시간 연결이 켜진 앱에서만 쓸 수 있어요.</p></div></main>';
     if (S.chalErr) return h + '<div class="card"><h3 class="jua">조금만 기다려 주세요</h3><p>건강 챌린지는 관리자가 서버를 새 버전으로 올리면 바로 쓸 수 있어요.</p></div></main>';
-    if (!p) return h + xIntro() + xFam() + '</main>';
+    if (!p) {
+      // 나는 안 하고 가족 것만 볼 때: 가족 챌린지를 먼저, 설명·시작은 접어 둠
+      if (!pubs().length || S.xIntro) return h + xIntro() + xFam() + '</main>';
+      return h + xFam() + '<div class="card xjoin">' + dinoStage(kindOf(S.me), colorOf(S.me), 64, 0) + '<div><b>나도 같이 해 볼까요?</b><small>식단·물·운동을 체크하면 내 공룡이 자라요.</small>' +
+        '<div class="row2"><button type="button" class="btn line" data-act="xintro">설명 보기</button><button type="button" class="btn" data-act="xintro">시작하기</button></div></div></div></main>';
+    }
     return h + xHero() + xQuests() + xWeight() + xWeek() + xFam() + xInbox() + xRewards() + xBadges() + '</main>';
   }
   function xHero() {
@@ -1376,7 +1386,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     if (!l.length) h += '<div class="empty" style="padding:16px">아직 같이 하는 가족이 없어요.<br>가족에게도 권해 보세요!</div>';
     l.forEach(function (p) {
       var dn = p.td === td ? p.dn || 0 : 0, tot = p.tot || 0, sent = cheerSent(p.n), open = S.xc && S.xc.to === p.n;
-      var vo = S.xv === p.n;
+      var vo = S.xv === p.n || (S.xv == null && !cpro(S.me) && l.length === 1);
       h += '<div class="xf"><button type="button" class="xfo" data-xv="' + esc(p.n) + '" aria-expanded="' + vo + '" aria-label="' + esc(p.n) + ' 챌린지 자세히 보기">' + head(p.n, 42) + '<span class="xt"><b>' + esc(p.n) + ' · Lv.' + (p.lv || 1) + ' <span class="xchev">' + (vo ? '▲' : '▼') + '</span></b><small>' + esc(lvTitle(p.lv || 1, kindOf(p.n))) + ' · 오늘 ' + dn + '/' + tot + (p.st ? ' · 🔥' + p.st + '일' : '') + (p.pct >= 0 ? ' · 목표 ' + p.pct + '%' : '') + '</small>' +
         '<span class="xmini"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></span></span></button>' +
         '<button type="button" class="xcheer' + (sent ? ' sent' : open ? ' on' : '') + '" data-xc="' + esc(p.n) + '" aria-expanded="' + !!open + '">' + (sent ? '응원함 ✓' : '👏 응원') + '</button></div>';
@@ -1581,7 +1591,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     if (ds.xq) { xTap(ds.xq); return; }
     if (ds.xn) { var pp = ds.xn.split('|'); xStep(pp[0], +pp[1]); return; }
     if (ds.xday !== undefined) { S.xDay = +ds.xday; render(true); return; }
-    if (ds.xv !== undefined) { S.xv = S.xv === ds.xv ? '' : ds.xv; render(true); return; }
+    if (ds.xv !== undefined) { S.xv = b.getAttribute('aria-expanded') === 'true' ? '' : ds.xv; render(true); return; }
     if (ds.xc !== undefined) { var ci = document.getElementById('xc_t'); S.xc = S.xc && S.xc.to === ds.xc ? null : { to: ds.xc, e: '👏', t: '' }; if (ci && S.xc) S.xc.t = ''; S.xr = null; render(true); return; }
     if (ds.xce) { if (S.xc) { var t1 = document.getElementById('xc_t'); if (t1) S.xc.t = t1.value; S.xc.e = ds.xce; render(true); } return; }
     if (ds.xcm) { if (S.xc) { S.xc.t = ds.xcm; render(true); } return; }
@@ -1591,6 +1601,7 @@ header.top h1{white-space:nowrap;font-size:clamp(22px,6.6vw,28px)}header.top>div
     if (ds.xqdel !== undefined) { xKeep(); var dq = S.xq[+ds.xqdel]; if (dq && confirm('\'' + dq.t + '\' 퀘스트를 지울까요? (그동안 받은 경험치는 그대로예요)')) { S.xq.splice(+ds.xqdel, 1); var y0 = window.scrollY; app.innerHTML = renderXset(); window.scrollTo(0, y0); xsHint(); } return; }
     switch (ds.act) {
       case 'xopen': xOpen(); break;
+      case 'xintro': S.xIntro = !S.xIntro; render(); break;
       case 'xback': S.view = S.xBack && S.xBack !== 'chal' && S.xBack !== 'xset' ? S.xBack : 'home'; S.xc = null; S.xr = null; render(); break;
       case 'xset':
         var p0 = cpro(S.me) || {}, b0 = body() || {};
